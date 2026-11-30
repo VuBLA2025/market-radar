@@ -1,61 +1,61 @@
 id,rank,title,url,domain,points,comments,author,posted_at
-50690685,1,Why I can't sell you a €1 email inbox,https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/,jannis.io,306,135,,2026-11-29T18:35:02
-50689816,2,"If you want failover to work well, use it often",https://bencane.com/posts/2026-11-25-failover-often/,bencane.com,165,41,,2026-11-29T17:02:54
-50689903,3,TrojanMaxxing: One-shotting VLM backdoors with weight-space programming,https://arxiv.org/abs/2611.27425,arxiv.org,154,57,,2026-11-29T17:12:02
-50690043,4,Nearly 2B credentials exposed in a publicly accessible database,https://www.expressvpn.com/research/2billion-credentials-exposed,expressvpn.com,111,51,,2026-11-29T17:26:09
-50691676,5,How the US Economy Works – an interactive map,https://economy.fogpier.com/,economy.fogpier.com,10,3,,2026-11-29T20:16:21
-50686688,6,"Google Antigravity ACP using ""custom-agent"" consumes 4x quota per token",https://github.com/google-antigravity/antigravity-cli/issues/1890,github.com,529,270,,2026-11-29T10:46:31
-50690267,7,Microplastics in household dust,https://idw-online.de/en/news881452,idw-online.de,53,79,,2026-11-29T17:48:42
-50690404,8,Underrated reasons to be thankful VI,https://dynomight.net/thanks-6/,dynomight.net,46,5,,2026-11-29T18:03:47
-50687448,9,"Borland's DOS compilers, rebuilt from their own binaries",https://github.com/abedegno/borland-reborn,github.com,165,68,,2026-11-29T12:51:39
-50690625,10,Four federal cases trace $974M in Nvidia chips and servers to China,https://ailately.com/articles/chip-smuggling-route-to-china,ailately.com,66,7,,2026-11-29T18:28:11
-50689389,11,"Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/,torrentfreak.com,205,52,,2026-11-29T16:24:27
-50689469,12,Salesforce: Turning a Freescale Dev Board into a Macintosh,https://bbenchoff.com/pages/Salesforce.html,bbenchoff.com,53,20,,2026-11-29T16:32:52
-50678242,13,An exhaustive review of design tool hover areas,https://tldraw.dev/blog/a-review-of-design-tool-hover-areas,tldraw.dev,136,15,,2026-11-28T14:49:00
-50665337,14,The Math Behind Counter-Strike Surfing,https://healeycodes.com/the-math-behind-counter-strike-surfing,healeycodes.com,200,32,,2026-11-27T10:47:20
-50680841,15,"""This message has been on the screen for almost two hours now.""",https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/,unsung.aresluna.org,147,102,,2026-11-28T18:57:47
-50687538,16,Your family should have a shared two-factor authentication code,https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/,shkspr.mobi,275,91,,2026-11-29T13:02:00
-50666051,17,"Marmot, an Alternative Go Compiler",https://marmot.gaurav.zip/,marmot.gaurav.zip,58,11,,2026-11-27T12:18:04
-50651729,18,Study explains why radiation-triggered failures occur in electronics,https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/,news.ncsu.edu,34,4,,2026-11-26T05:14:09
-50685643,19,"FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",https://arxiv.org/abs/2609.37693,arxiv.org,206,59,,2026-11-29T06:58:25
-50687017,20,So you want to build a mainstream formally verifiable language,https://danilafe.com/blog/verifiable_language/,danilafe.com,74,52,,2026-11-29T11:37:24
-50684400,21,Attention Kmart shoppers – music played over the store PA,https://www.attentionshoppers.net/,attentionshoppers.net,470,141,,2026-11-29T02:24:23
-50688360,22,I Like Working on Hard Problems,https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems,riccardobusetti.me,53,26,,2026-11-29T14:43:03
-50689523,23,Spectral imaging through time – Elad Orbach,https://eladorbach.com/writing/rolling-shutter-multispectral/,eladorbach.com,17,2,,2026-11-29T16:37:15
-50689083,24,A portable SCTP userland stack,https://github.com/sctplab/usrsctp,github.com,29,17,,2026-11-29T15:51:41
-50686078,25,Get a Cable Modem Go to Jail (1999),http://telecom.csail.mit.edu/judy-sammel.html,telecom.csail.mit.edu,167,79,,2026-11-29T08:37:49
-50690694,26,A curated selection of Arc-inspired browsers,https://arclikes.com,arclikes.com,23,14,,2026-11-29T18:35:45
-50691466,27,Anthropic has made a major breakthrough in theoretical cryptanalysis,https://twitter.com/AndrewCurran_/status/2127127873802911864,twitter.com,43,25,,2026-11-29T19:54:02
-50652028,28,Vernor Vinge: The curse of the mummy's tomb (1992),https://akkartik.name/post/straumli,akkartik.name,117,74,,2026-11-26T06:08:18
-50683972,29,Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan,https://adamgreenough.net/blog/wordpress-php-versions/,adamgreenough.net,244,109,,2026-11-29T01:14:32
-50678153,30,Disk Utility needs loving care and attention,https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/,eclecticlight.co,148,99,,2026-11-28T14:37:45
-50667154,31,Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0),https://github.com/BobClawblaw/torqwave,github.com,41,16,,2026-11-27T14:10:37
-50629853,32,The M-Vave FM-1 FM Synthesizer and the Success of Open Source,https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source,hashbangcode.com,165,107,,2026-11-24T15:43:52
-50687944,33,Heavy-lift drones deliver 55 tonnes of solar panels to live site,https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/,constructionenquirer.com,34,10,,2026-11-29T13:58:22
-50691630,34,Russia's War Transforms Ukraine into a World-Leading Military Producer,https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/,jamestown.org,6,0,,2026-11-29T20:11:53
-50641990,35,Optimizing Rustc's next trait solver,https://donsz.nl/blog/optimizing-rustcs-next-trait-solver,donsz.nl,205,40,,2026-11-25T13:23:58
-50669961,36,An open-source version of z-biotics,https://www.oliviali.me/freebiotics,oliviali.me,18,2,,2026-11-27T18:17:17
-50686603,37,Domes,https://www.shelterpub.com/domes,shelterpub.com,41,13,,2026-11-29T10:27:46
-50691265,38,UK DWP(Welfare and Pensions) services offline after cyber attack,https://www.bbc.co.uk/news/articles/cxvg275y9de8o,bbc.co.uk,6,0,,2026-11-29T19:33:05
-50656350,39,People who refuse to let their gadgets die,https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/,theatlantic.com,104,115,,2026-11-26T15:34:06
-50690417,40,Have You Tried Using Your Agent?,https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/,blog.jim-nielsen.com,21,14,,2026-11-29T18:04:50
-50676723,41,Audible removes download option for purchased audiobooks,https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks,consumerrights.wiki,1458,548,,2026-11-28T11:51:27
-50681616,42,Show HN: I made a tiny live replica of SFO,https://tinysfo.com/,tinysfo.com,568,173,,2026-11-28T20:19:37
-50685334,43,Beating Floating Point at Its Own Game: Posit Arithmetic [pdf],http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf,johngustafson.net,88,28,,2026-11-29T05:43:28
-50684792,44,Hacker Laws,https://github.com/dwmkerr/hacker-laws,github.com,115,18,,2026-11-29T03:42:13
-50691211,45,Leaked Gemini API Key Could Lead to Entire Google Account Suspension,https://twitter.com/edandersen/status/2127012038471987306,twitter.com,12,0,,2026-11-29T19:27:42
-50667848,46,Revisiting Importance Sampling,https://lisyarus.github.io/blog/posts/revisiting-importance-sampling.html,lisyarus.github.io,9,0,,2026-11-27T15:10:45
-50682659,47,PocketBase has moved off GitHub,https://github.com/pocketbase/pocketbase/issues/7872,github.com,384,223,,2026-11-28T22:12:15
-50688934,48,Perplexity and Cloudflare decision models carry China bias,https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias,hirundo.io,101,86,,2026-11-29T15:38:02
-50691356,49,GPT Sol 6.2 feels Nerfed,https://taoofmac.com/space/notes/2026/11/29/1133,taoofmac.com,8,2,,2026-11-29T19:41:23
-50690834,50,Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins,https://ntlddata.com/applications/applicant/vercel-inc,ntlddata.com,10,1,,2026-11-29T18:49:21
-50646798,51,"Guitar Hero, but for Hand Bells",https://dingdonghero.com,dingdonghero.com,75,16,,2026-11-25T20:05:04
-50690687,52,"Show HN: Flat fee inference limited by speed, not tokens",https://wideband.dev/app?promo=HACKERNEWS,wideband.dev,18,15,,2026-11-29T18:35:17
-50690778,53,Scientists print human liver tissue in breakthrough that could save lives,https://www.techspot.com/news/111044-scientists-print-human-liver-tissue-breakthrough-could-save.html,techspot.com,10,0,,2026-11-29T18:44:26
-50687907,54,The Tao of Coding with Agent Harnesses,https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses,vivekchopra.com,6,0,,2026-11-29T13:54:01
-50686815,55,AI judges men more harshly: Gender bias in artificial intelligence,https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias,popularai.org,16,1,,2026-11-29T11:09:56
-50685105,56,Show HN: RK3588 QEMU emulator running unmodified Armbian images,https://github.com/petabyt/clanker-rkqemu,github.com,52,31,,2026-11-29T04:52:21
-50683565,57,Lua as a Query Language,https://remy.wang/blog/lua-ql.html,remy.wang,103,20,,2026-11-29T00:09:06
-50636799,58,The Rise of Low Precision Floating Point,https://arxiv.org/abs/2611.00301,arxiv.org,71,24,,2026-11-25T00:17:54
-50642567,59,Tilapia are multi-jawed monsters,https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/,signoregalilei.com,111,44,,2026-11-25T14:20:08
-50658063,60,What Changes When You Upgrade from PostgreSQL 18 to 19,https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18,rishigoomar.com,131,56,,2026-11-26T18:25:21
+50695539,1,Sudoku's Hidden Rule,https://cyrusjavan.com/posts/solving-with-uniqueness/,cyrusjavan.com,181,73,,2026-11-30T03:49:48
+50676130,2,The state of Rust allocators in 2026: stabilised,https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/,cetra3.github.io,69,15,,2026-11-28T09:42:09
+50693649,3,Claude and I found a dwarf planet candidate,https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate,joshuawolk.com,333,139,,2026-11-29T23:39:37
+50693569,4,Post-quantum encryption adoption,https://radar.cloudflare.com/post-quantum,radar.cloudflare.com,245,115,,2026-11-29T23:31:48
+50693701,5,"Ozempic indirectly boosts fertility, causing surprise pregnancies",https://health.clevelandclinic.org/ozempic-babies,health.clevelandclinic.org,192,144,,2026-11-29T23:42:42
+50689816,6,"If you want failover to work well, use it often",https://bencane.com/posts/2026-11-25-failover-often/,bencane.com,397,91,,2026-11-29T17:02:54
+50693617,7,Self-hosted software development factory,https://kudmitry.com/articles/self-hosted-software-development-factory/,kudmitry.com,165,72,,2026-11-29T23:36:19
+50693623,8,Cyanobacterium can adapt to simulated Martian conditions,https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/,bioengineer.org,91,26,,2026-11-29T23:36:54
+50673375,9,Historic Great Lakes Bulker Departs for Boneyard,https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard,maritime-executive.com,18,5,,2026-11-28T01:08:30
+50690043,10,Nearly 2B credentials exposed in a publicly accessible database,https://www.expressvpn.com/research/2billion-credentials-exposed,expressvpn.com,238,118,,2026-11-29T17:26:09
+50689903,11,TrojanMaxxing: One-shotting VLM backdoors with weight-space programming,https://arxiv.org/abs/2611.27425,arxiv.org,226,72,,2026-11-29T17:12:02
+50694650,12,Lessons from Charlie Munger's Harvard School Commencement Speech,https://www.umr.io/blog/charlie-munger-harvard-speech,umr.io,74,19,,2026-11-30T01:40:11
+50693315,13,Banned from Google?,https://bannedfromgoogle.com/,bannedfromgoogle.com,521,262,,2026-11-29T23:02:27
+50673082,14,"Happy 60th Birthday to PDP-10, running ITS and Zork",https://hyperties.org/machine/games/zork/,hyperties.org,43,3,,2026-11-28T00:25:06
+50695689,15,Emulator for Symbolics XL-1200 Lisp machine,https://unya.github.io/xl1200-emu/,unya.github.io,25,3,,2026-11-30T04:17:15
+50635246,16,New York Ban AI Chatbot Toys for 5 Years,https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot,governor.ny.gov,138,93,,2026-11-24T21:49:50
+50691466,17,Anthropic has made a major breakthrough in theoretical cryptanalysis,https://twitter.com/AndrewCurran_/status/2127127873802911864,twitter.com,418,368,,2026-11-29T19:54:02
+50675526,18,"So, how fast is numerical computation in Lean?",https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/,robertboy18.github.io,7,0,,2026-11-28T07:28:36
+50676907,19,Why MySQL OR is slower than IN,https://www.percona.com/blog/why-mysql-or-is-slower-than-in/,percona.com,17,6,,2026-11-28T12:21:31
+50690685,20,Why I can't sell you a €1 email inbox,https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/,jannis.io,813,347,,2026-11-29T18:35:02
+50671342,21,"So, I rewrote my game in C3",https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/,madrigalgames.com,116,20,,2026-11-27T20:29:30
+50669096,22,How to Brew Solar Powered Coffee,https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/,solar.lowtechmagazine.com,61,36,,2026-11-27T17:07:31
+50617489,23,Mass Destruction of Weapons,https://computer.rip/2026-11-22-mass-destruction-of-weapons.html,computer.rip,70,30,,2026-11-23T19:17:04
+50690404,24,Underrated reasons to be thankful VI,https://dynomight.net/thanks-6/,dynomight.net,182,60,,2026-11-29T18:03:47
+50694304,25,Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4,https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4,videocardz.com,171,97,,2026-11-30T00:53:27
+50680841,26,"""This message has been on the screen for almost two hours now.""",https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/,unsung.aresluna.org,269,165,,2026-11-28T18:57:47
+50690267,27,Microplastics in household dust,https://idw-online.de/en/news881452,idw-online.de,184,197,,2026-11-29T17:48:42
+50665337,28,The Math Behind Counter-Strike Surfing,https://healeycodes.com/the-math-behind-counter-strike-surfing,healeycodes.com,369,61,,2026-11-27T10:47:20
+50687448,29,"Borland's DOS compilers, rebuilt from their own binaries",https://github.com/abedegno/borland-reborn,github.com,232,84,,2026-11-29T12:51:39
+50694426,30,Looped Models are Fast Multi-Token Predictors,https://arxiv.org/abs/2611.33896,arxiv.org,93,15,,2026-11-30T01:08:47
+50693631,31,Porting Old Llamasoft Games to iOS,https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/,blog.gingerbeardman.com,34,7,,2026-11-29T23:37:49
+50666051,32,"Marmot, an Alternative Go Compiler",https://marmot.gaurav.zip/,marmot.gaurav.zip,120,28,,2026-11-27T12:18:04
+50678242,33,An exhaustive review of design tool hover areas,https://tldraw.dev/blog/a-review-of-design-tool-hover-areas,tldraw.dev,205,26,,2026-11-28T14:49:00
+50692592,34,The End of Robot Learning and the Last Research Agenda,https://vedder.io/misc/end_of_robot_learning.html,vedder.io,68,35,,2026-11-29T21:48:10
+50690625,35,Four federal cases trace $974M in Nvidia chips and servers to China,https://ailately.com/articles/chip-smuggling-route-to-china,ailately.com,294,130,,2026-11-29T18:28:11
+50686688,36,"Google Antigravity ACP using ""custom-agent"" consumes 4x quota per token",https://github.com/google-antigravity/antigravity-cli/issues/1890,github.com,630,306,,2026-11-29T10:46:31
+50686078,37,Get a Cable Modem Go to Jail (1999),http://telecom.csail.mit.edu/judy-sammel.html,telecom.csail.mit.edu,209,95,,2026-11-29T08:37:49
+50693825,38,The Shortest IPv6 Addresses,https://ache.one/notes/vanity-ipv6,ache.one,17,0,,2026-11-29T23:55:52
+50687538,39,Your family should have a shared two-factor authentication code,https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/,shkspr.mobi,373,132,,2026-11-29T13:02:00
+50687017,40,So you want to build a mainstream formally verifiable language,https://danilafe.com/blog/verifiable_language/,danilafe.com,108,75,,2026-11-29T11:37:24
+50651729,41,Study explains why radiation-triggered failures occur in electronics,https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/,news.ncsu.edu,61,6,,2026-11-26T05:14:09
+50670180,42,A Completely Useless Instruction?,https://www.os2museum.com/wp/a-completely-useless-instruction/,os2museum.com,58,2,,2026-11-27T18:36:01
+50695970,43,Google CEO promises to review Gemini-related Google account bans,https://twitter.com/sundarpichai/status/2127253022636130380,twitter.com,22,7,,2026-11-30T05:12:15
+50689389,44,"Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/,torrentfreak.com,336,91,,2026-11-29T16:24:27
+50652028,45,Vernor Vinge: The curse of the mummy's tomb (1992),https://akkartik.name/post/straumli,akkartik.name,145,95,,2026-11-26T06:08:18
+50695375,46,Update on Google Account Suspensions,https://twitter.com/NewsFromGoogle/status/2127222026578563134,twitter.com,33,8,,2026-11-30T03:21:31
+50629853,47,The M-Vave FM-1 FM Synthesizer and the Success of Open Source,https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source,hashbangcode.com,193,125,,2026-11-24T15:43:52
+50695664,48,Ask HN: What software and hardware are you sing for self hosted LLM rigs?,https://news.ycombinator.com/item?id=50695664,news.ycombinator.com (Ask/Show HN),20,6,,2026-11-30T04:12:57
+50693725,49,If It Floats,https://blog.coredump.cx/p/if-it-floats,blog.coredump.cx,14,2,,2026-11-29T23:45:09
+50676723,50,Audible removes download option for purchased audiobooks,https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks,consumerrights.wiki,1489,555,,2026-11-28T11:51:27
+50689469,51,Salesforce: Turning a Freescale Dev Board into a Macintosh,https://bbenchoff.com/pages/Salesforce.html,bbenchoff.com,73,30,,2026-11-29T16:32:52
+50693574,52,Increased Capacity Amplifies Direction,https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html,oak.ninja,23,13,,2026-11-29T23:32:07
+50656350,53,People who refuse to let their gadgets die,https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/,theatlantic.com,131,135,,2026-11-26T15:34:06
+50689083,54,A portable SCTP userland stack,https://github.com/sctplab/usrsctp,github.com,40,37,,2026-11-29T15:51:41
+50695740,55,Amazon S3 now supports reading parts of multipart uploads in progress,https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/,aws.amazon.com,19,1,,2026-11-30T04:25:25
+50681616,56,Show HN: I made a tiny live replica of SFO,https://tinysfo.com/,tinysfo.com,597,180,,2026-11-28T20:19:37
+50694921,57,FAFO: Don't Get Got,https://neonronin.sh/blog/stop-putting-model-keys-in-the-sandbox/,neonronin.sh,10,0,,2026-11-30T02:15:52
+50684400,58,Attention Kmart shoppers – music played over the store PA,https://www.attentionshoppers.net/,attentionshoppers.net,514,157,,2026-11-29T02:24:23
+50694287,59,Law 4 – No More Account Closures,https://stateofutopia.com/laws/4/law4,stateofutopia.com,6,1,,2026-11-30T00:51:43
+50684792,60,Hacker Laws,https://github.com/dwmkerr/hacker-laws,github.com,134,20,,2026-11-29T03:42:13
