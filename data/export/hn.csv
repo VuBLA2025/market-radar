@@ -1,61 +1,61 @@
 id,rank,title,url,domain,points,comments,author,posted_at
-50781297,1,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384,https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94,github.com,63,14,,2026-12-06T05:37:18
-50780836,2,MAI Transcribe 2.5: The new frontier of speech recognition,https://microsoft.ai/news/mai-transcribe-2-5/,microsoft.ai,170,41,,2026-12-06T04:03:56
-50775641,3,Joint statement from Anthropic and OpenAI on recent advances in cryptography,https://www.anthropic.com/news/joint-statement-cryptography,anthropic.com,1070,720,,2026-12-05T17:22:31
-50780204,4,Gaia unveils two-billion-star map of our galaxy and beyond,https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond,esa.int,110,36,,2026-12-06T02:14:12
-50779419,5,The bitter lesson for agent memory,https://hatchery.build/blog/the-bitter-lesson-for-agent-memory,hatchery.build,268,87,,2026-12-06T00:06:28
-50778976,6,I gave Claude a $100 drone and some instructions,https://oleksgorpynich.com/blog/claude-drone,oleksgorpynich.com,156,52,,2026-12-05T23:13:03
-50780145,7,Open Music Theory,https://viva.pressbooks.pub/openmusictheory/,viva.pressbooks.pub,123,22,,2026-12-06T02:03:12
-50778049,8,"OpenBridge, a modern standard for industrial UIs",https://www.openbridge.no,openbridge.no,277,53,,2026-12-05T21:31:51
-50727227,9,Two-Photon Mesoscope,https://github.com/benkrasnow/Two_photon_mesoscope,github.com,40,3,,2026-12-02T10:05:16
-50781605,10,Minisign 2 Is Here,https://00f.net/2026/12/04/minisign2/,00f.net,8,0,,2026-12-06T06:49:14
-50781172,11,Pioneer Head Unit Animations,https://github.com/youxufkhan/carozerra,github.com,16,4,,2026-12-06T05:08:43
-50779630,12,Linux 7.3 on a stock 4 MB Macintosh Plus,https://github.com/ActionRetro/nugget-linux,github.com,112,32,,2026-12-06T00:37:45
-50717499,13,Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything,https://github.com/baidu/Unlimited-SVG/,github.com,59,1,,2026-12-01T16:59:41
-50780294,14,Plato's Key-a rotation and a global scale let an LLM use other's representations,https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key,hazyresearch.stanford.edu,58,4,,2026-12-06T02:30:00
-50776982,15,The need for at least a third mobile OS option,https://blog.ovalerio.net/archives/3359,blog.ovalerio.net,228,161,,2026-12-05T19:30:07
-50774578,16,Mistral Vibe: The coding agent for chonky codebases,https://mistral.ai/products/vibe/,mistral.ai,385,131,,2026-12-05T15:38:36
-50722008,17,"Snakes can cartwheel, hilarious new slow-motion footage shows",https://www.sciencefocus.com/news/snakes-cartwheel-footage,sciencefocus.com,32,3,,2026-12-01T22:32:34
-50780464,18,Practical Quantum Safe Bitcoin,https://github.com/EspressoSystems/PQSB,github.com,34,21,,2026-12-06T03:01:19
-50780803,19,Time to Replace the Managers with AI?,https://openexecutive.ai,openexecutive.ai,20,22,,2026-12-06T03:58:28
-50776787,20,"DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",https://dreamstation.systems/personal/dkimdebian.html,dreamstation.systems,204,35,,2026-12-05T19:12:56
-50781274,21,"A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",https://polyproto.org/blog/2026/12/04/pqc-situation/,polyproto.org,9,3,,2026-12-06T05:32:56
-50775795,22,"Yes, P-256 is probably cooked",https://www.int08h.com/post/how-cooked-are-your-keys/,int08h.com,301,157,,2026-12-05T17:37:21
-50761662,23,Owls in Towels,https://owlsintowels.org/,owlsintowels.org,425,43,,2026-12-04T14:55:21
-50716402,24,Investigating Phantom Memory in Kubernetes,https://hatchet.run/blog/kubernetes-phantom-memory,hatchet.run,10,0,,2026-12-01T15:45:45
-50762542,25,They should be dead: how snow insects survive freezing temps,https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/,quantamagazine.org,10,1,,2026-12-04T15:57:15
-50744404,26,Does a worm have thoughts? A conversation with biologist Michael Levin,https://new.life.com/stories-details/michael-levin-consciousness,new.life.com,20,2,,2026-12-03T12:02:53
-50779417,27,Claude Coke: Would Al agents buy cocaine from the dark web?,https://ghollbeck.github.io/claude-coke-blog/,ghollbeck.github.io,58,31,,2026-12-06T00:06:27
-50777765,28,Cryptography rumors are getting more specific,https://www.johndcook.com/blog/2026/12/05/dlp-attack/,johndcook.com,183,126,,2026-12-05T20:59:58
-50777858,29,Science fiction for people who hate science fiction,https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/,classicsofsciencefiction.com,110,173,,2026-12-05T21:10:19
-50781026,30,New York court bars Kalshi from offering sports bets to users under 21,https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/,reuters.com,50,8,,2026-12-06T04:38:39
-50722754,31,Celestial Navigation,https://calebkruse.com/10-projects/sextant/,calebkruse.com,87,11,,2026-12-01T23:39:10
-50777899,32,I'm archiving the GTK bindings,https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601,forum.crystal-lang.org,85,63,,2026-12-05T21:14:57
-50772169,33,Your Attention Costs $100k,https://tornikeo.com/your-attention-costs-100k/,tornikeo.com,1134,467,,2026-12-05T10:41:53
-50778581,34,“I know better than you”: Evaluating silent instruction overrides,https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612,roboticscenter.ai,60,36,,2026-12-05T22:28:18
-50781441,35,"WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812,noc.org,3,0,,2026-12-06T06:12:48
-50778103,36,Royal Society Publishing Photography Competition Finalists 2026,https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/,royalsociety.org,73,5,,2026-12-05T21:37:08
-50773224,37,Why not rewrite ESLint in Rust?,https://github.com/eslint/eslint/discussions/21626,github.com,254,229,,2026-12-05T13:19:55
-50778105,38,RSS Still Works,https://toolbox.rss.here.now/,toolbox.rss.here.now,303,103,,2026-12-05T21:37:19
-50781207,39,"Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",https://github.com/csa7mdm/a2a-gateway,github.com,6,1,,2026-12-06T05:17:00
-50772977,40,"OpenSSH: ""switch default key type generated to ECDSA NISTP384""",https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8,github.com,599,298,,2026-12-05T12:51:07
-50773867,41,"AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",https://journals.sagepub.com/doi/10.1177/10949968261487442,journals.sagepub.com,134,52,,2026-12-05T14:23:49
-50743213,42,Proof-oriented programming in Verus vs. Lean,https://willcrichton.net/notes/verus-lean-bitset/,willcrichton.net,52,14,,2026-12-03T09:42:09
-50772881,43,OpenEMR Electronic Health Record Platform Under Siege,https://www.vulncheck.com/blog/openemr-under-siege,vulncheck.com,141,60,,2026-12-05T12:37:21
-50779126,44,Secret Elliptic Curveballs,https://www.netmeister.org/blog/curveballs.html,netmeister.org,55,13,,2026-12-05T23:29:00
-50770970,45,Google Play Integrity locks out alternative operating systems,https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems,consumerrights.wiki,829,441,,2026-12-05T06:44:19
-50777717,46,All-Attention Transformer,https://arxiv.org/abs/1907.01470,arxiv.org,44,8,,2026-12-05T20:52:00
-50781231,47,Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink,https://www.phoronix.com/news/Vino-Driver-Redacted-Back,phoronix.com,18,0,,2026-12-06T05:23:21
-50773827,48,Reinforcement Learning from Verifiable Rewards (eBook),https://rlvrbook.com/,rlvrbook.com,115,13,,2026-12-05T14:18:04
-50735473,49,Implementing 128-bit atomics in Cranelift,https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/,trifectatech.org,27,1,,2026-12-02T20:22:47
-50773386,50,"Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",https://kidger.site/thoughts/just-know-stuff/,kidger.site,102,42,,2026-12-05T13:36:57
-50777628,51,Anthropic is not living up to its ideals,https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals,lesswrong.com,342,230,,2026-12-05T20:43:01
-50757517,52,Intellectual Debt After Generative AI,https://www.noemamag.com/intellectual-debt-after-generative-ai/,noemamag.com,699,477,,2026-12-04T07:24:44
-50773105,53,OpenAI mcpfs: MCP Filesystem Tools,https://github.com/openai/mcpfs,github.com,127,59,,2026-12-05T13:06:08
-50734761,54,"Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",https://scene.p10node.org/en,scene.p10node.org,158,20,,2026-12-02T19:43:26
-50780151,55,Six Experts on Reclaiming AI for the Public Good,https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/,thereader.mitpress.mit.edu,16,1,,2026-12-06T02:04:16
-50777949,56,Brazil Sends Google the Bill for YouTube's Fake AI Doctors,https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/,latinamericanpost.com,179,70,,2026-12-05T21:20:56
-50773480,57,A growing number of heists target cargoes of kit for data centres,https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme,economist.com,82,23,,2026-12-05T13:46:02
-50772972,58,Show HN: Post-quantum secure boot for the ESP32 and Pico 2,https://github.com/microtun/microtun-boot,github.com,85,29,,2026-12-05T12:50:49
-50771319,59,California to require businesses to provide customers with human support,https://calmatters.digitaldemocracy.org/bills/b-29278,calmatters.digitaldemocracy.org,667,388,,2026-12-05T08:00:58
-50780860,60,Ask HN: Are PRs still the right way to review AI written code?,https://news.ycombinator.com/item?id=50780860,news.ycombinator.com (Ask/Show HN),14,8,,2026-12-06T04:08:14
+50784883,1,Making Open-Source Models Reliable Research Assistants for Mathematicians,https://hy.tencent.ai/research/hymath?langVersion=en,hy.tencent.ai,607,229,,2026-12-06T16:04:41
+50785014,2,Cracking the cryptogram in a Zürich law firm's window,https://www.dogatekin.com/blog/zurich-cryptogram/,dogatekin.com,268,46,,2026-12-06T16:20:37
+50785772,3,How fast can you break an elliptic curve?,https://ecdlp.live/,ecdlp.live,131,32,,2026-12-06T17:44:04
+50716851,4,I Randomly Started Caring About Coconut Water,https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html,natewooding.com,148,95,,2026-12-01T16:14:11
+50784058,5,"Mt. Gox still hasn't finished paying creditors, 12 years on",https://blog.everstrike.io/mt-gox-repayment-timeline/,blog.everstrike.io,172,100,,2026-12-06T14:28:54
+50783703,6,LLM UI Smells and How to Avoid Them,https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb,gist.github.com,467,213,,2026-12-06T13:36:11
+50785178,7,Using Kindle Paperwhite first gen (5th gen) in 2026,https://issei.space/blog/kindle-paperwhite-5th-gen-2026/,issei.space,55,38,,2026-12-06T16:38:31
+50785466,8,Mid-conversation system instructions in the Gemini API,https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/,blog.google,63,19,,2026-12-06T17:08:35
+50716565,9,How Hot Are Mitochondria?,https://matthewleighton.substack.com/p/how-hot-are-mitochondria,matthewleighton.substack.com,244,92,,2026-12-01T15:58:51
+50786310,10,"Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/,japannews.yomiuri.co.jp,18,23,,2026-12-06T18:38:33
+50781297,11,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384,https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94,github.com,386,133,,2026-12-06T05:37:18
+50785139,12,Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB,https://cactuscompute.com/blog/mirage,cactuscompute.com,40,10,,2026-12-06T16:35:19
+50785408,13,Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES,https://artie.com/careers,artie.com,0,0,,2026-12-06T17:04:06
+50722008,14,"Snakes can cartwheel, hilarious new slow-motion footage shows",https://www.sciencefocus.com/news/snakes-cartwheel-footage,sciencefocus.com,437,74,,2026-12-01T22:32:34
+50787332,15,Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI,https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi,newrepublic.com,16,0,,2026-12-06T20:21:36
+50737051,16,Making It Easier to Build and Ship Games on Xbox,https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/,news.xbox.com,110,41,,2026-12-02T22:04:52
+50787125,17,Learnings from running an LLM honeypot network,https://vectoral.com/blog/llm-honeypot-network,vectoral.com,6,0,,2026-12-06T20:02:17
+50780836,18,MAI Transcribe 2.5: The new frontier of speech recognition,https://microsoft.ai/news/mai-transcribe-2-5/,microsoft.ai,390,118,,2026-12-06T04:03:56
+50784182,19,"OpenAI's CFO reveals ""$3B ad run rate"" was annualized off ONE DAY",https://twitter.com/ns123abc/status/2128911006709457268,twitter.com,300,158,,2026-12-06T14:46:23
+50783316,20,Local models are good enough now,https://www.potluria.com/blog/local-models-are-good-enough-now,potluria.com,428,363,,2026-12-06T12:32:50
+50736518,21,Quantization Everywhere with Rotated Fourier Surrogate,https://arxiv.org/abs/2612.00568,arxiv.org,3,0,,2026-12-02T21:29:11
+50781892,22,Intel confirms Hyper-Threading flaw in several CPUs,https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m,tldrdailynews.com,275,128,,2026-12-06T07:53:47
+50781605,23,Minisign 2 Is Here,https://00f.net/2026/12/04/minisign2/,00f.net,185,21,,2026-12-06T06:49:14
+50780204,24,Gaia unveils two-billion-star map of our galaxy and beyond,https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond,esa.int,311,110,,2026-12-06T02:14:12
+50785118,25,Project Gutenberg stuck offline after vandal turns book pages into link farm,https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326,theregister.com,85,32,,2026-12-06T16:32:32
+50728683,26,Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens,https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens,academia.edu,135,21,,2026-12-02T13:18:58
+50779419,27,The bitter lesson for agent memory,https://hatchery.build/blog/the-bitter-lesson-for-agent-memory,hatchery.build,506,155,,2026-12-06T00:06:28
+50778049,28,"OpenBridge, a modern standard for industrial UIs",https://www.openbridge.no,openbridge.no,475,110,,2026-12-05T21:31:51
+50783448,29,An Antikythera Field Trip,https://analogue.press/p/an-antikythera-field-trip,analogue.press,59,9,,2026-12-06T12:57:20
+50778191,30,Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism,https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/,mountainlion.org,27,6,,2026-12-05T21:46:45
+50736888,31,Killed Any Mutants Lately?,https://entropicthoughts.com/killed-any-mutants-recently,entropicthoughts.com,31,16,,2026-12-02T21:54:41
+50785564,32,Show HN: Opsh – A terminal AI assistant for Linux servers over SSH,https://opsh.dev/,opsh.dev,20,12,,2026-12-06T17:20:26
+50755200,33,Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming,https://www.youtube.com/watch?v=-1AajkwngqM,youtube.com,207,75,,2026-12-04T01:36:36
+50778976,34,I gave Claude a $100 drone and some instructions,https://oleksgorpynich.com/blog/claude-drone,oleksgorpynich.com,311,118,,2026-12-05T23:13:03
+50740696,35,"Cem's Bottle Caps – a childhood collection, browsable by drink, color and year",https://denizcemonduygu.com/caps/,denizcemonduygu.com,7,2,,2026-12-03T04:18:20
+50775641,36,Joint statement from Anthropic and OpenAI on recent advances in cryptography,https://www.anthropic.com/news/joint-statement-cryptography,anthropic.com,1209,807,,2026-12-05T17:22:31
+50780145,37,Open Music Theory,https://viva.pressbooks.pub/openmusictheory/,viva.pressbooks.pub,240,87,,2026-12-06T02:03:12
+50750309,38,QSL? (Do You Confirm Receipt of My Transmission?) (2022),https://standardsmanual.com/products/qsl,standardsmanual.com,6,1,,2026-12-03T18:31:14
+50786706,39,"US stock exchanges begin 23/5 trading, moving closer to continuous equity market",https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html,cnbc.com,12,5,,2026-12-06T19:16:58
+50779630,40,Linux 7.3 on a stock 4 MB Macintosh Plus,https://github.com/ActionRetro/nugget-linux,github.com,181,49,,2026-12-06T00:37:45
+50743840,41,Handling dates and times in SQL queries with PostgreSQL,https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql,mon-code.net,41,37,,2026-12-03T10:59:21
+50786791,42,Portswigger CEO pulls 'disrespectful and hurtful' post about mass sackings,https://www.theregister.com/on-prem/2026/12/03/tech-ceo-pulls-disrespectful-and-hurtful-post-about-mass-sackings/5314179,theregister.com,9,2,,2026-12-06T19:24:25
+50784033,43,Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project,https://rootbar.app/,rootbar.app,29,19,,2026-12-06T14:23:59
+50717499,44,Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything,https://github.com/baidu/Unlimited-SVG/,github.com,130,11,,2026-12-01T16:59:41
+50726214,45,Variable-Length Integers in Go,https://kmcd.dev/posts/variable-length-integers/,kmcd.dev,19,1,,2026-12-02T07:25:04
+50776787,46,"DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",https://dreamstation.systems/personal/dkimdebian.html,dreamstation.systems,235,38,,2026-12-05T19:12:56
+50786479,47,Nvidia's Brutal Week Shows Challenge of Containing Huang Crisis,https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis,bloomberg.com,11,0,,2026-12-06T18:55:13
+50786138,48,There was no briefing. They lied,https://twitter.com/mikebelshe/status/2129320672166101406,twitter.com,28,1,,2026-12-06T18:24:00
+50765632,49,The Busy Beaver Frontier (2020) [pdf],https://www.scottaaronson.com/papers/bb.pdf,scottaaronson.com,30,4,,2026-12-04T19:27:47
+50785446,50,US stock market 23/5 trading begins tonight,https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins,theguardian.com,28,15,,2026-12-06T17:07:41
+50780294,51,Plato's Key-a rotation and a global scale let an LLM use other's representations,https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key,hazyresearch.stanford.edu,105,35,,2026-12-06T02:30:00
+50727227,52,Two-Photon Mesoscope,https://github.com/benkrasnow/Two_photon_mesoscope,github.com,93,9,,2026-12-02T10:05:16
+50772169,53,Your Attention Costs $100k,https://tornikeo.com/your-attention-costs-100k/,tornikeo.com,1218,487,,2026-12-05T10:41:53
+50784948,54,Rbanffy/vt330-font: A TTF version of the VT-330 ROM fonts,https://github.com/rbanffy/vt330-font,github.com,7,3,,2026-12-06T16:13:26
+50776982,55,The need for at least a third mobile OS option,https://blog.ovalerio.net/archives/3359,blog.ovalerio.net,434,388,,2026-12-05T19:30:07
+50777765,56,Cryptography rumors are getting more specific,https://www.johndcook.com/blog/2026/12/05/dlp-attack/,johndcook.com,255,156,,2026-12-05T20:59:58
+50777858,57,Science fiction for people who hate science fiction,https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/,classicsofsciencefiction.com,144,250,,2026-12-05T21:10:19
+50761662,58,Owls in Towels,https://owlsintowels.org/,owlsintowels.org,588,56,,2026-12-04T14:55:21
+50762542,59,They should be dead: how snow insects survive freezing temps,https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/,quantamagazine.org,45,5,,2026-12-04T15:57:15
+50785114,60,Designspace Theory,https://superpolator.com/designspace.html,superpolator.com,6,1,,2026-12-06T16:32:03
