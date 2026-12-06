@@ -2287,6 +2287,22 @@
     "avg_comments": 88.1,
     "top_domain": "github.com"
    }
+  },
+  {
+   "at": "2026-12-06T07:46:53+00:00",
+   "books": {
+    "count": 1000,
+    "avg_price": 35.07,
+    "in_stock_pct": 100.0,
+    "avg_rating": 2.92
+   },
+   "hn": {
+    "count": 60,
+    "avg_points": 185.0,
+    "max_points": 1134,
+    "avg_comments": 85.8,
+    "top_domain": "github.com"
+   }
   }
  ]
 }
