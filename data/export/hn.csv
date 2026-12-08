@@ -1,61 +1,61 @@
 id,rank,title,url,domain,points,comments,author,posted_at
-50784883,1,Making open-source models reliable research assistants for mathematicians,https://hy.tencent.ai/research/hymath?langVersion=en,hy.tencent.ai,880,312,,2026-12-06T16:04:41
-50790089,2,Anonymous Lean proof of resolution of singularities,https://www.math.ias.edu/~bhatt/resolutions/index.html,math.ias.edu,368,217,,2026-12-07T01:58:58
-50753954,3,Hardware design rules you should never break,https://predictabledesigns.com/hardware-design-rules-never-break/,predictabledesigns.com,146,43,,2026-12-03T23:23:49
-50790598,4,I spent $715 trying to claim the Pangram bounty using the LessWrong corpus,https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the,lesswrong.com,129,94,,2026-12-07T03:19:31
-50790743,5,"Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",https://chetaslua.github.io/pelican-ride/,chetaslua.github.io,416,85,,2026-12-07T03:41:28
-50790663,6,"FreeCAD 26.3 released, moving to three releases a year",https://github.com/FreeCAD/FreeCAD/releases/tag/26.3,github.com,89,44,,2026-12-07T03:31:52
-50760568,7,Visited Links Are Purple,https://dbushell.com/2026/11/16/visited-links/,dbushell.com,57,21,,2026-12-04T13:40:08
-50787397,8,NSA weighing restrictions on AI-powered cryptography work,https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/,reuters.com,297,292,,2026-12-06T20:29:13
-50785014,9,Cracking the cryptogram in a Zürich law firm's window,https://www.dogatekin.com/blog/zurich-cryptogram/,dogatekin.com,513,80,,2026-12-06T16:20:37
-50788025,10,Open source firmware for MediaTek MT7601U USB WiFi cards,https://github.com/matu6968/open-mt7601u-fw,github.com,172,49,,2026-12-06T21:33:36
-50716851,11,I randomly started caring about coconut water,https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html,natewooding.com,426,287,,2026-12-01T16:14:11
-50787943,12,Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2,https://ashutoshai.com/showcase/guides/local-family-medical-companion,ashutoshai.com,139,34,,2026-12-06T21:26:22
-50781892,13,Intel confirms hyper-threading flaw across multiple CPU generations,https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned,techpowerup.com,322,151,,2026-12-06T07:53:47
-50790538,14,Sovereign Agents: The Pathway to Irreversible Loss of Control,https://www.cnas.org/publications/reports/sovereign-agents,cnas.org,84,68,,2026-12-07T03:10:45
-50788058,15,Show HN: German Enigma Machine Walkthrough,https://raemond.com/enigma/,raemond.com,124,10,,2026-12-06T21:36:50
-50758346,16,The Arraylist That Never Moves,https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html,shkhuz.github.io,36,16,,2026-12-04T09:11:26
-50747451,17,Funny Bugs: DMA Myths,https://blog.tigris.fr/2026/12/02/funny-bugs-dma-myths/,blog.tigris.fr,5,1,,2026-12-03T15:41:59
-50785772,18,How fast can you break an elliptic curve?,https://ecdlp.live/,ecdlp.live,261,77,,2026-12-06T17:44:04
-50779419,19,The bitter lesson for agent memory,https://hatchery.build/blog/the-bitter-lesson-for-agent-memory,hatchery.build,613,183,,2026-12-06T00:06:28
-50787332,20,Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI,https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi,newrepublic.com,626,354,,2026-12-06T20:21:36
-50788769,21,Claude now burns your own tokens preparing bug reports for Anthropic,https://twitter.com/game00dev/status/2129709935953076495,twitter.com,369,95,,2026-12-06T22:53:09
-50783703,22,LLM UI smells and how to avoid them,https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb,gist.github.com,924,304,,2026-12-06T13:36:11
-50790124,23,The Proof in the Code,https://www.quantabooks.org/books/the-proof-in-the-code/,quantabooks.org,25,2,,2026-12-07T02:03:46
-50788834,24,A Wave of Data Leaks in Japan Comes from a Single Marketing Tool,https://unseen-japan.com/karte-data-leak-japan-banks/,unseen-japan.com,66,14,,2026-12-06T22:59:51
-50717212,25,A Design for a Mechanical Computer,https://timhutton.github.io/2026/11/30/mechanical-computer.html,timhutton.github.io,11,0,,2026-12-01T16:40:06
-50790856,26,A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit,https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246,inc.com,107,28,,2026-12-07T03:57:18
-50785178,27,Using Kindle Paperwhite first gen (5th gen) in 2026,https://issei.space/blog/kindle-paperwhite-5th-gen-2026/,issei.space,126,84,,2026-12-06T16:38:31
-50789142,28,"""ARR"" Stands for ""Fraud""",https://maddo.xxx/thoughts/arr-stands-for-fraud.html,maddo.xxx,166,82,,2026-12-06T23:45:32
-50788570,29,Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts,https://twitter.com/rohanpaul_ai/status/2128994665320079536,twitter.com,237,82,,2026-12-06T22:32:45
-50787125,30,Learnings from running an LLM honeypot network,https://vectoral.com/blog/llm-honeypot-network,vectoral.com,99,19,,2026-12-06T20:02:17
-50750056,31,The software industry was built on a capability gap that no longer exists,https://blog.con.rs/2026/12/02/capability-gap.html,blog.con.rs,99,107,,2026-12-03T18:14:30
-50791555,32,Quantifying the Mathocalypse,https://defensesindepth.bio/quantifying-the-mathocalypse/,defensesindepth.bio,5,0,,2026-12-07T05:41:56
-50786310,33,Robotic dog designed to scare off bears,https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/,japannews.yomiuri.co.jp,50,56,,2026-12-06T18:38:33
-50792257,34,The Nvidia Trainwreck,https://www.youtube.com/watch?v=e0gg-QU7tTo,youtube.com,9,2,,2026-12-07T07:28:53
-50787271,35,John Scalzi – Five Years a Church Owner,https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner/,whatever.scalzi.com,61,16,,2026-12-06T20:16:22
-50785408,36,Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES,https://artie.com/careers,artie.com,0,0,,2026-12-06T17:04:06
-50766658,37,Style in body is now valid HTML,https://olliewilliams.xyz/blog/style-in-body-now-valid/,olliewilliams.xyz,66,26,,2026-12-04T20:50:07
-50736518,38,Quantization Everywhere with Rotated Fourier Surrogate,https://arxiv.org/abs/2612.00568,arxiv.org,73,5,,2026-12-02T21:29:11
-50791434,39,"Pqtls: Verify your migration to hybrid post-quantum TLS, from src to live prd",https://github.com/PelagionRobotics/pelagion-quantum-handshake,github.com,5,0,,2026-12-07T05:23:39
-50787980,40,Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU,http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html,allthingsembedded.blogspot.com,37,8,,2026-12-06T21:29:40
-50785139,41,Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB,https://cactuscompute.com/blog/mirage,cactuscompute.com,73,14,,2026-12-06T16:35:19
-50784058,42,"Mt. Gox still hasn't finished paying creditors, 12 years on",https://blog.everstrike.io/mt-gox-repayment-timeline/,blog.everstrike.io,306,201,,2026-12-06T14:28:54
-50762109,43,"Chrome's P-256 CA distrust is about the intermediate's key, not your site key",https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html,cybersecuritynewsreport.com,44,10,,2026-12-04T15:26:58
-50728683,44,Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens,https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens,academia.edu,159,28,,2026-12-02T13:18:58
-50790707,45,There's no reason for software to be slow anymore,https://danluu.com/no-slow/,danluu.com,6,1,,2026-12-07T03:37:13
-50737051,46,Making It Easier to Build and Ship Games on Xbox,https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/,news.xbox.com,159,77,,2026-12-02T22:04:52
-50775641,47,Joint statement from Anthropic and OpenAI on recent advances in cryptography,https://www.anthropic.com/news/joint-statement-cryptography,anthropic.com,1229,822,,2026-12-05T17:22:31
-50785466,48,Mid-conversation system instructions in the Gemini API,https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/,blog.google,94,31,,2026-12-06T17:08:35
-50781297,49,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384,https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94,github.com,416,162,,2026-12-06T05:37:18
-50716565,50,How Hot Are Mitochondria?,https://matthewleighton.substack.com/p/how-hot-are-mitochondria,matthewleighton.substack.com,323,126,,2026-12-01T15:58:51
-50722008,51,"Snakes can cartwheel, hilarious new slow-motion footage shows",https://www.sciencefocus.com/news/snakes-cartwheel-footage,sciencefocus.com,513,90,,2026-12-01T22:32:34
-50754507,52,What It Takes to Make Critical Mineral Recovery Bankable and Insurable,https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable/,ccsi.columbia.edu,18,4,,2026-12-04T00:18:15
-50791344,53,Hisense smart TVs fingerprint what you watch every 2.7 seconds,https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen,tomshardware.com,21,6,,2026-12-07T05:07:28
-50790070,54,What are the filter / map / reduce of error handling? – Rye blog,https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/,ryelang.org,7,3,,2026-12-07T01:56:20
-50755200,55,Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming,https://www.youtube.com/watch?v=-1AajkwngqM,youtube.com,238,87,,2026-12-04T01:36:36
-50788880,56,Open Source Firmware for Realtek RTL8811CU/RTL8821CU USB WiFi Cards,https://github.com/matu6968/open-rtl8821cu-rtw88-fw,github.com,13,3,,2026-12-06T23:08:16
-50788870,57,French chateau owner takes Google to court over fake reviews,https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140,connexionfrance.com,87,41,,2026-12-06T23:06:06
-50788429,58,The 100x Trap,https://human-tokens.dev/p/qe0sP5u9/the-100x-trap,human-tokens.dev,11,2,,2026-12-06T22:18:12
-50765469,59,Show HN: Plastic disk force chain simulator,https://forcechains.jkool.dev/,forcechains.jkool.dev,48,15,,2026-12-04T19:15:57
-50746108,60,What a Framer site looks like as an Astro project,https://pull.page/blog/framer-to-astro-export-what-you-get,pull.page,13,3,,2026-12-03T14:21:21
+50800677,1,Unprivileged users can hijack TCP ports on Linux kernels since 4.11,https://www.openwall.com/lists/oss-security/2026/12/07/3,openwall.com,396,89,,2026-12-07T21:06:26
+50798828,2,Thank You HN: Six Years of Mathematics,https://news.ycombinator.com/item?id=50798828,news.ycombinator.com (Ask/Show HN),668,79,,2026-12-07T18:46:09
+50800830,3,21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets,https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/,orca.security,163,39,,2026-12-07T21:20:41
+50802424,4,Beyond the Theorem Economy,https://davidbessis.substack.com/p/beyond-the-theorem-economy,davidbessis.substack.com,48,13,,2026-12-07T23:56:19
+50799662,5,Cohere Transcribe 2: Open-Weight Speech Recognition,https://cohere.com/blog/transcribe-2,cohere.com,258,90,,2026-12-07T19:49:54
+50797973,6,Ask HN: Is Learning a Waste of Time?,https://news.ycombinator.com/item?id=50797973,news.ycombinator.com (Ask/Show HN),354,338,,2026-12-07T17:37:36
+50797510,7,They are vibecoding in the field,https://fig.blue/posts/they-are-vibecoding-in-the-field/,fig.blue,450,263,,2026-12-07T17:00:54
+50796504,8,"Ask HN: Is AI ""Skill"" Irrelevant?",https://news.ycombinator.com/item?id=50796504,news.ycombinator.com (Ask/Show HN),189,166,,2026-12-07T15:39:06
+50780079,9,First footage of an anglerfish sucking prey into its toothed maw,https://www.cbc.ca/lite/story/9.7447059,cbc.ca,41,10,,2026-12-06T01:50:05
+50802686,10,Building a theorem prover in pure TypeScript Types and proving Riemann with it,https://github.com/FrickHazard/typescript-riemann-hypothesis,github.com,25,7,,2026-12-08T00:30:19
+50797321,11,Small acts of kindness matter more than you think (2023),https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap,vox.com,289,180,,2026-12-07T16:44:34
+50793983,12,Critical Vulnerability Chain in TeamViewer Clients,https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/,teamviewer.com,525,144,,2026-12-07T11:35:17
+50779738,13,OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o,https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d,bsky.app,102,47,,2026-12-06T00:55:53
+50799160,14,Show HN: I found a dead Microsoft URL on a $3 shirt and registered it,https://defyallchallenges.com/,defyallchallenges.com,136,35,,2026-12-07T19:11:24
+50802780,15,Sidewalk Archive: How has ordinary life changed since the earliest films?,https://www.sidewalkarchive.com,sidewalkarchive.com,11,2,,2026-12-08T00:42:03
+50756453,16,Germany in ruins: Remaking an 80-year-old map,https://www.datawrapper.de/blog/pie-map-remake-wwii,datawrapper.de,6,2,,2026-12-04T04:29:25
+50803387,17,Neural Deformable Optimizer: a learned iterative solver for cloth simulation,https://zhoujingyu.com/nedo/,zhoujingyu.com,3,0,,2026-12-08T02:03:23
+50744488,18,Xbox partners CLI,https://github.com/xbox/cli/blob/main/docs/README.md,github.com,171,77,,2026-12-03T12:13:29
+50772341,19,Tiling the Plane with Pentagons,https://plus.maths.org/trouble-five,plus.maths.org,26,2,,2026-12-05T11:17:23
+50762214,20,Dehydrated 'water bears' may be able to survive a millennium on Mars,https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars,psu.edu,54,17,,2026-12-04T15:33:24
+50803342,21,"Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",https://postbirdapp.com/,postbirdapp.com,3,0,,2026-12-08T01:55:52
+50794739,22,"P-256, Workhorse Elliptic Curve, Dies at 29",https://www.int08h.com/post/p-256-obituary/,int08h.com,382,143,,2026-12-07T13:02:00
+50793627,23,"No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/,jakobmaier.at,509,167,,2026-12-07T10:46:20
+50797518,24,Converge (YC S23) is hiring a product engineer (NYC),https://www.runconverge.com/careers/product-engineer,runconverge.com,0,0,,2026-12-07T17:01:25
+50796259,25,Lawmakers Probe Data Security at ID Verification Firms,https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/,krebsonsecurity.com,181,63,,2026-12-07T15:19:41
+50797440,26,GitHub needs collective moderation primitives,https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives,blog.yossarian.net,180,94,,2026-12-07T16:54:26
+50783437,27,A Better UTF-8 Automaton,https://orlp.net/blog/utf8-dfa/,orlp.net,90,10,,2026-12-06T12:55:15
+50794287,28,Tesla and SpaceX end talks over merger,https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2,ft.com,316,521,,2026-12-07T12:12:10
+50803268,29,Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally',https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/,techcrunch.com,9,3,,2026-12-08T01:43:08
+50797112,30,Exit Signs: A deep dive into the backhaul infrastructure of residential proxies,https://arxiv.org/abs/2612.07426,arxiv.org,157,107,,2026-12-07T16:26:54
+50728495,31,No New Crops,https://ambrook.com/offrange/perspective/no-new-crops,ambrook.com,30,20,,2026-12-02T13:00:07
+50799396,32,Disruption with GitHub Actions,https://www.githubstatus.com/incidents/53t083fsgv4t,githubstatus.com,101,69,,2026-12-07T19:30:37
+50792816,33,So all software is free as in money now?,https://matduggan.com/so-all-software-is-free-as-in-money-now/,matduggan.com,506,417,,2026-12-07T08:43:46
+50774390,34,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",https://github.com/gfire-sigs/gvx,github.com,59,15,,2026-12-05T15:20:15
+50798894,35,Show HN: A map of where your savings would last a lifetime,https://wheretoretire.app,wheretoretire.app,84,57,,2026-12-07T18:50:29
+50792971,36,Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel),https://wasmdroid.dev/,wasmdroid.dev,305,66,,2026-12-07T09:06:27
+50802204,37,"Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",https://twitter.com/__alpoge__/status/2130080183470411888,twitter.com,98,40,,2026-12-07T23:34:06
+50795676,38,Materia-UI: A Final Fantasy VII UI component library,https://www.materia-ui.com/,materia-ui.com,702,145,,2026-12-07T14:32:15
+50746858,39,Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust,https://github.com/gitkb/meta,github.com,24,10,,2026-12-03T15:07:59
+50780292,40,NSF – Accelerated Bachelor's to PhD (AccelPhD),https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd,nsf.gov,81,112,,2026-12-06T02:29:31
+50795410,41,Ask HN: Were you notified by DoorDash about its 274M-account data breach?,https://news.ycombinator.com/item?id=50795410,news.ycombinator.com (Ask/Show HN),523,154,,2026-12-07T14:06:55
+50772399,42,ASCII Validation from 2.5 to 114 GB/s with SIMD,https://modulovalue.com/blog/vectorizing-ascii-decoding/,modulovalue.com,72,6,,2026-12-05T11:25:59
+50795092,43,The Flattening of Culture Enters the A.I. Era,https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era,newyorker.com,154,125,,2026-12-07T13:37:15
+50794140,44,The smooth 4D Poincaré conjecture is false,https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/,kim-em.github.io,147,113,,2026-12-07T11:53:21
+50796407,45,Bento: Take Software Apart,https://takeitapart.app/,takeitapart.app,160,59,,2026-12-07T15:30:00
+50790089,46,Anonymous Lean proof of resolution of singularities,https://www.math.ias.edu/~bhatt/resolutions/index.html,math.ias.edu,488,341,,2026-12-07T01:58:58
+50724117,47,"When your kids cut snowflakes this December, teach them prime factorization",https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/,moultano.wordpress.com,167,84,,2026-12-02T02:10:43
+50797207,48,Little Snitch 7 is available,https://www.obdev.at/products/littlesnitch/index.html,obdev.at,218,116,,2026-12-07T16:35:15
+50792109,49,What AI math is like: a look into the sub-n-log-n multiplication algorithm,https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html,vitalik.eth.limo,239,97,,2026-12-07T07:08:03
+50799346,50,Nasdaq 23/5 Trading,https://www.nasdaq.com/23-5-trading,nasdaq.com,20,7,,2026-12-07T19:27:43
+50790663,51,"FreeCAD 26.3 released, moving to three releases a year",https://github.com/FreeCAD/FreeCAD/releases/tag/26.3,github.com,318,215,,2026-12-07T03:31:52
+50762611,52,"If you use Tokio, you should override the default allocator",https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/,dial9-rs.github.io,140,89,,2026-12-04T16:02:11
+50798961,53,Security Incident Follow-Up,https://hex.pm/blog/security-incident-follow-up,hex.pm,29,5,,2026-12-07T18:57:37
+50761432,54,Formally verifying Erlang/Elixir programs with embedded Lean proofs,https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean,dashbit.co,184,40,,2026-12-04T14:40:18
+50781892,55,Intel confirms hyper-threading flaw across multiple CPU generations,https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned,techpowerup.com,421,175,,2026-12-06T07:53:47
+50802320,56,Amiga Books: All models are covered from the A1000 to the A4000,https://commodore.bombjack.org/amiga/,commodore.bombjack.org,7,2,,2026-12-07T23:45:48
+50766189,57,Optimizing beyond the compiler with kernel‑checked equivalence proofs,https://tacitresearch.com/blog/proved-faster-machine-code/,tacitresearch.com,65,13,,2026-12-04T20:13:25
+50802410,58,Formally detecting logical errors in US law,https://lexifina.com/blog/logical-errors-in-us-law,lexifina.com,19,5,,2026-12-07T23:54:53
+50803412,59,OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI,https://www.nature.com/articles/d41586-026-03994-0,nature.com,3,0,,2026-12-08T02:07:08
+50744173,60,Chess Openings,https://chess-visualization.joshuadam.com/,chess-visualization.joshuadam.com,184,106,,2026-12-03T11:34:14
