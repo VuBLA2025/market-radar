@@ -1,61 +1,61 @@
 id,rank,title,url,domain,points,comments,author,posted_at
-50927980,1,"Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",https://news.ycombinator.com/item?id=50927980,news.ycombinator.com (Ask/Show HN),993,401,,2026-12-16T23:44:46
-50924202,2,The end of Anna's Archive,https://annas-archive.gl/,annas-archive.gl,2761,678,,2026-12-16T18:58:40
-50930674,3,Condemn Alpöge and Anthropic's anti-scientific behavior,https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/,proofsandprompts.com,87,52,,2026-12-17T04:20:49
-50925154,4,Own Your Phone,https://www.ownyourphone.org/,ownyourphone.org,929,265,,2026-12-16T19:58:25
-50928210,5,Linux privilege escalation on every kernel from v4.20,https://seclists.org/oss-sec/2026/q4/1214,seclists.org,267,93,,2026-12-17T00:04:32
-50926931,6,Windscribe Is Leaving Canada,https://windscribe.com/blog/windscribe-is-leaving-canada/,windscribe.com,263,34,,2026-12-16T22:05:48
-50928992,7,"PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",https://www.pgbouncer.org/changelog.html#pgbouncer-126x,pgbouncer.org,117,14,,2026-12-17T01:12:08
-50900902,8,FreeBSD 15.2 Release,https://www.freebsd.org/releases/15.2R/relnotes/,freebsd.org,16,0,,2026-12-15T04:20:48
-50924548,9,Tapping Don't Allow did not stop an app from accessing camera in iOS,https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/,dbg.re,399,114,,2026-12-16T19:19:40
-50890124,10,Pixel Art for an Incompetent Artist,https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/,jonashietala.se,66,28,,2026-12-14T14:03:28
-50927560,11,Show HN: I'm 80 and built a wisdom playground with AI,https://wisdomtable.ai/,wisdomtable.ai,219,46,,2026-12-16T23:02:25
-50925298,12,Gemini Live 1 and Gemini Live Duplex 1,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/,blog.google,278,110,,2026-12-16T20:07:25
-50923985,13,Redis confirms breach: 8.4 MB of backups from 26 customer databases taken,https://redis.io/blog/security-incident-redis-development-systems-122026/,redis.io,318,83,,2026-12-16T18:45:47
-50925121,14,Upcoming Critical PHP Security Release,https://www.php.net/archive/2026.php,php.net,197,118,,2026-12-16T19:56:01
-50921804,15,AI undermines decades of research on effective problem solving,https://www.fast.ai/posts/2026-12-09-problem-finding/,fast.ai,438,193,,2026-12-16T16:23:17
-50920167,16,Micron and Apple expand partnership with American-made memory,https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/,apple.com,458,213,,2026-12-16T14:29:14
-50867238,17,One of the Largest Crab Aggregations Ever Recorded [video],https://www.youtube.com/watch?v=LrsSWNXLFyc,youtube.com,62,12,,2026-12-12T17:07:58
-50929378,18,A woman buried in France 23k years ago carried Siberian DNA,https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635,theconversation.com,49,8,,2026-12-17T01:49:38
-50920909,19,Opensky – Open-source alternative to OpenAI Skydive,https://github.com/saadkamal/opensky,github.com,479,121,,2026-12-16T15:19:06
-50925648,20,Muse Ember 1.1,https://dev.meta.ai/models/muse-ember,dev.meta.ai,164,71,,2026-12-16T20:31:53
-50921788,21,Allstate has been attacked almost continuously by AI tools,https://www.allstate.com/serviceupdate,allstate.com,471,353,,2026-12-16T16:22:03
-50925118,22,Xorg-Server 26.1.0,https://lists.x.org/archives/xorg-announce/2026-December/003775.html,lists.x.org,159,78,,2026-12-16T19:55:58
-50927987,23,CU scientists discover first new land mammal from the US in 8 decades,https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades,colorado.edu,66,6,,2026-12-16T23:45:36
-50921498,24,What's using all my System Data on iOS?,https://sebastian.io/blog/tracking-ios-storage-system-data,sebastian.io,164,58,,2026-12-16T16:00:10
-50924467,25,Further theorems beyond the 41 dropped by Alpöge–Anon–Claude,https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html,math.mit.edu,146,103,,2026-12-16T19:15:05
-50885457,26,Rilke in Spain and the Spirit World,https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/,publicdomainreview.org,24,1,,2026-12-14T04:59:19
-50921547,27,Gemini Titanium,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/,blog.google,672,310,,2026-12-16T16:03:28
-50923155,28,SDR32 – A Modern RTL-SDR Alternative,https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative,hackaday.io,156,42,,2026-12-16T17:54:12
-50873899,29,What Is Entropy? A Measure of Just How Little We Know,https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/,quantamagazine.org,78,16,,2026-12-13T08:16:41
-50927814,30,I don't want your goddamn Claude output,https://news.ycombinator.com/item?id=50927814,news.ycombinator.com (Ask/Show HN),1337,599,,2026-12-16T23:28:40
-50922351,31,Statular (YC S23) Is Hiring a Founding Engineer,https://www.workatastartup.com/jobs/130698,workatastartup.com,0,0,,2026-12-16T17:00:27
-50897442,32,Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier,https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/,a.wholelottanothing.org,167,43,,2026-12-14T21:31:35
-50917360,33,"Volumetric clouds in WebGL 2, rendered in real time in the browser",https://cloud-lab-lovis.vercel.app,cloud-lab-lovis.vercel.app,454,86,,2026-12-16T10:14:21
-50918356,34,Ubiquiti Introduces UniFi Remote and Hardware KVM,https://blog.ui.com/article/introducing-unifi-remote,blog.ui.com,290,127,,2026-12-16T12:02:30
-50919789,35,Decoupling the Unix Dynamic Linker from the C Library,https://arxiv.org/abs/2612.23815,arxiv.org,224,83,,2026-12-16T14:01:47
-50921426,36,"Google to pay $1B, let schools opt out of AI mode in FTC settlement",https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/,reuters.com,584,227,,2026-12-16T15:54:59
-50924795,37,ClickHouse: Add the `KDB` table engine and the `kdb` table function,https://github.com/ClickHouse/ClickHouse/pull/140426,github.com,47,23,,2026-12-16T19:34:37
-50919927,38,Finding Shakespeare in a Haystack,https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack,resobscura.substack.com,38,2,,2026-12-16T14:11:47
-50922922,39,LoomNano: Three tiny transformers you can train from scratch,https://github.com/kaicianflone/LoomNano,github.com,93,10,,2026-12-16T17:40:07
-50890523,40,A quant with their own book: a story of a trading team,https://bhft.com/blog/quant-with-their-own-book,bhft.com,27,5,,2026-12-14T14:33:09
-50869337,41,How Redis Stays Fast with a Single-Threaded Event Loop,https://sushantdhiman.dev/blog/redis-decode-2/,sushantdhiman.dev,50,23,,2026-12-12T20:38:14
-50923220,42,Hebrew Wikipedia's Erasure of Palestinians,https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869,tandfonline.com,289,77,,2026-12-16T17:57:20
-50872453,43,"PGPony: Real PGP encryption, in your pocket",https://pgpony.app/,pgpony.app,39,10,,2026-12-13T03:06:42
-50921576,44,Some final thoughts for the students in my grad programming languages class,https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/,decomposition.al,94,50,,2026-12-16T16:05:36
-50927911,45,Superconductivity in High-Pressure Hydrides confirmed near the ice point,https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides,mpic.de,15,5,,2026-12-16T23:36:45
-50929977,46,Safe AI bill would make frontier open weight models infeasible [pdf],https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf,sarajacobs.house.gov,25,12,,2026-12-17T02:59:38
-50906571,47,Researcher releases iOS zero-day after no response from Apple,https://github.com/lostfnm/hotd0g,github.com,2489,1259,,2026-12-15T16:03:32
-50925475,48,Evaluating AI agents on open-ended computer architecture design,https://arxiv.org/abs/2612.21142,arxiv.org,17,1,,2026-12-16T20:19:19
-50924255,49,Show HN: A relief map you can pour water on,https://tactile.earth/cloudburst/,tactile.earth,78,12,,2026-12-16T19:01:09
-50924121,50,Internet Friends,https://xkcd.com/3338/,xkcd.com,452,95,,2026-12-16T18:53:47
-50922999,51,Ladybird 2026.51.0 (alpha) released with browser extension support,https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0,github.com,119,13,,2026-12-16T17:44:53
-50873515,52,Myths of Maths: The Golden Ratio,https://plus.maths.org/myths-maths-golden-ratio,plus.maths.org,230,75,,2026-12-13T07:04:43
-50912948,53,"Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",https://www.youtube.com/watch?v=1Lka-hNXP74,youtube.com,1005,321,,2026-12-16T00:26:59
-50914594,54,Elliptic Curve Discrete Logarithms in L[1/2] Time,https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026,github.com,270,129,,2026-12-16T03:48:24
-50926021,55,OpenCode – Degraded Performance,https://opencode.ai/status/,opencode.ai,30,10,,2026-12-16T20:58:30
-50919046,56,Dynamic Weird Machine Programming,https://openai.com/index/dynamic-weird-machine-programming/,openai.com,103,57,,2026-12-16T13:05:07
-50890734,57,Wiki-numbers: Every number in English Wikipedia,"https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",wiki-numbers.grahn.dev,85,13,,2026-12-14T14:49:08
-50890854,58,The visual culture of eating spaghetti,https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti,europeana.eu,57,11,,2026-12-14T14:58:04
-50909348,59,openpilot 1.0,https://blog.comma.ai/openpilot1.0/,blog.comma.ai,1108,435,,2026-12-15T19:14:36
-50922254,60,New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark,https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark,requesty.ai,217,88,,2026-12-16T16:53:55
+50927980,1,"Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",https://news.ycombinator.com/item?id=50927980,news.ycombinator.com (Ask/Show HN),1901,750,,2026-12-16T23:44:46
+50924202,2,The end of Anna's Archive,https://annas-archive.gl/,annas-archive.gl,3459,858,,2026-12-16T18:58:40
+50933107,3,Opus5.5 safeguards trigger when asking about Huawei GPU and local models,https://news.ycombinator.com/item?id=50933107,news.ycombinator.com (Ask/Show HN),291,113,,2026-12-17T09:18:12
+50925154,4,Own Your Phone,https://www.ownyourphone.org/,ownyourphone.org,1409,392,,2026-12-16T19:58:25
+50877720,5,2027 is prime year,https://community.wolfram.com/t/2027-is-prime-year/28811,community.wolfram.com,182,40,,2026-12-13T15:43:51
+50926931,6,Windscribe Is Leaving Canada,https://windscribe.com/blog/windscribe-is-leaving-canada/,windscribe.com,561,128,,2026-12-16T22:05:48
+50928210,7,Linux privilege escalation on every kernel from v4.20,https://seclists.org/oss-sec/2026/q4/1214,seclists.org,506,202,,2026-12-17T00:04:32
+50866380,8,Typography of Neon Genesis Evangelion (2019),https://fontsinuse.com/uses/28760/neon-genesis-evangelion,fontsinuse.com,124,18,,2026-12-12T15:31:38
+50900902,9,FreeBSD 15.2,https://www.freebsd.org/releases/15.2R/relnotes/,freebsd.org,157,45,,2026-12-15T04:20:48
+50924548,10,Tapping Don't Allow did not stop an app from accessing camera in iOS,https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/,dbg.re,512,136,,2026-12-16T19:19:40
+50928992,11,"PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",https://www.pgbouncer.org/changelog.html#pgbouncer-126x,pgbouncer.org,229,64,,2026-12-17T01:12:08
+50923985,12,Redis confirms breach: 8.4 MB of backups from 26 customer databases taken,https://redis.io/blog/security-incident-redis-development-systems-122026/,redis.io,393,99,,2026-12-16T18:45:47
+50925121,13,Upcoming Critical PHP Security Release,https://www.php.net/archive/2026.php,php.net,325,197,,2026-12-16T19:56:01
+50927560,14,Show HN: I'm 80 and built a wisdom playground with AI,https://wisdomtable.ai/,wisdomtable.ai,352,95,,2026-12-16T23:02:25
+50901811,15,Bach and the Musical Möbius Strip,https://plus.maths.org/topology-music-m-bius-strip,plus.maths.org,40,10,,2026-12-15T07:01:50
+50933620,16,Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?,https://news.ycombinator.com/item?id=50933620,news.ycombinator.com (Ask/Show HN),110,134,,2026-12-17T10:19:50
+50921804,17,AI undermines decades of research on effective problem solving,https://www.fast.ai/posts/2026-12-09-problem-finding/,fast.ai,544,227,,2026-12-16T16:23:17
+50920167,18,Micron and Apple expand partnership with American-made memory,https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/,apple.com,492,241,,2026-12-16T14:29:14
+50925298,19,Gemini Live 1 and Gemini Live Duplex 1,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/,blog.google,335,122,,2026-12-16T20:07:25
+50920909,20,Opensky – Open-source alternative to OpenAI Skydive,https://github.com/saadkamal/opensky,github.com,545,143,,2026-12-16T15:19:06
+50934184,21,TikTok Fined a Record $2B in Europe over 'Addictive Design',https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html,nytimes.com,37,19,,2026-12-17T11:25:20
+50929378,22,A woman buried in France 23k years ago carried Siberian DNA,https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635,theconversation.com,106,38,,2026-12-17T01:49:38
+50932698,23,The case of the bug that caused network cards to catch fire,https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/,devblogs.microsoft.com,22,3,,2026-12-17T08:25:49
+50873453,24,An Olive Harvest in England,https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9,ft.com,18,10,,2026-12-13T06:53:53
+50925648,25,Muse Ember 1.1,https://dev.meta.ai/models/muse-ember,dev.meta.ai,203,83,,2026-12-16T20:31:53
+50921788,26,Allstate has been attacked almost continuously by AI tools,https://www.allstate.com/serviceupdate,allstate.com,519,387,,2026-12-16T16:22:03
+50921498,27,What's using all my System Data on iOS?,https://sebastian.io/blog/tracking-ios-storage-system-data,sebastian.io,254,77,,2026-12-16T16:00:10
+50904975,28,"The Oldest Digital Signature (Hash-based signatures, part 1)",https://upcoder.com/23/the-oldest-digital-signature/,upcoder.com,7,1,,2026-12-15T14:01:56
+50903708,29,A place to find type samples from non-Latin scripts,https://www.w3.org/International/type-samples/,w3.org,10,0,,2026-12-15T11:56:19
+50867238,30,One of the largest crab aggregations ever recorded [video],https://www.youtube.com/watch?v=LrsSWNXLFyc,youtube.com,120,41,,2026-12-12T17:07:58
+50921547,31,Gemini Titanium,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/,blog.google,720,328,,2026-12-16T16:03:28
+50917360,32,"Volumetric clouds in WebGL 2, rendered in real time in the browser",https://cloud-lab-lovis.vercel.app,cloud-lab-lovis.vercel.app,474,92,,2026-12-16T10:14:21
+50873899,33,What Is Entropy? A Measure of Just How Little We Know,https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/,quantamagazine.org,119,32,,2026-12-13T08:16:41
+50918356,34,Ubiquiti Introduces UniFi Remote and Hardware KVM,https://blog.ui.com/article/introducing-unifi-remote,blog.ui.com,297,130,,2026-12-16T12:02:30
+50923155,35,SDR32 – A Modern RTL-SDR Alternative,https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative,hackaday.io,175,50,,2026-12-16T17:54:12
+50924467,36,Further theorems beyond the 41 dropped by Alpöge–Anon–Claude,https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html,math.mit.edu,170,121,,2026-12-16T19:15:05
+50925118,37,Xorg-Server 26.1.0,https://lists.x.org/archives/xorg-announce/2026-December/003775.html,lists.x.org,199,144,,2026-12-16T19:55:58
+50885457,38,Rilke in Spain and the Spirit World,https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/,publicdomainreview.org,45,1,,2026-12-14T04:59:19
+50897442,39,Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier,https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/,a.wholelottanothing.org,177,47,,2026-12-14T21:31:35
+50919789,40,Decoupling the Unix Dynamic Linker from the C Library,https://arxiv.org/abs/2612.23815,arxiv.org,237,89,,2026-12-16T14:01:47
+50902412,41,Map a drifting tape tempo onto the REAPER grid,https://frogwizard.bearblog.dev/reaper-tape-tempo-map/,frogwizard.bearblog.dev,6,5,,2026-12-15T08:42:16
+50922351,42,Statular (YC S23) Is Hiring a Founding Engineer,https://www.workatastartup.com/jobs/130698,workatastartup.com,0,0,,2026-12-16T17:00:27
+50927814,43,I don't want your goddamn Claude output,https://news.ycombinator.com/item?id=50927814,news.ycombinator.com (Ask/Show HN),1639,739,,2026-12-16T23:28:40
+50927987,44,CU scientists discover first new land mammal from the US in 8 decades,https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades,colorado.edu,77,7,,2026-12-16T23:45:36
+50934614,45,UK House of Lords to be replaced with elected Senate,https://www.bbc.co.uk/news/live/c6n4e8gd77yrt,bbc.co.uk,14,3,,2026-12-17T12:12:01
+50906571,46,Researcher releases iOS zero-day after no response from Apple,https://github.com/lostfnm/hotd0g,github.com,2499,1267,,2026-12-15T16:03:32
+50932572,47,Our buildings have grown uglier,https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture,worksinprogress.news,89,106,,2026-12-17T08:09:41
+50921426,48,"Google to pay $1B, let schools opt out of AI mode in FTC settlement",https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/,reuters.com,601,235,,2026-12-16T15:54:59
+50934735,49,Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws,https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34,wsj.com,9,1,,2026-12-17T12:24:57
+50922922,50,LoomNano: Three tiny transformers you can train from scratch,https://github.com/kaicianflone/LoomNano,github.com,99,12,,2026-12-16T17:40:07
+50923220,51,Hebrew Wikipedia's Erasure of Palestinians,https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869,tandfonline.com,372,91,,2026-12-16T17:57:20
+50924795,52,ClickHouse: Add the `KDB` table engine and the `kdb` table function,https://github.com/ClickHouse/ClickHouse/pull/140426,github.com,49,24,,2026-12-16T19:34:37
+50912948,53,"Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",https://www.youtube.com/watch?v=1Lka-hNXP74,youtube.com,1015,331,,2026-12-16T00:26:59
+50921576,54,Some final thoughts for the students in my grad programming languages class,https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/,decomposition.al,105,59,,2026-12-16T16:05:36
+50932503,55,Show HN: Math 3.0 – Math textbooks with Lean,https://math3.tamnd.com/,math3.tamnd.com,14,3,,2026-12-17T08:01:56
+50914594,56,Elliptic Curve Discrete Logarithms in L[1/2] Time,https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026,github.com,281,131,,2026-12-16T03:48:24
+50869337,57,How Redis Stays Fast with a Single-Threaded Event Loop,https://sushantdhiman.dev/blog/redis-decode-2/,sushantdhiman.dev,54,26,,2026-12-12T20:38:14
+50909348,58,openpilot 1.0,https://blog.comma.ai/openpilot1.0/,blog.comma.ai,1111,438,,2026-12-15T19:14:36
+50873515,59,Myths of Maths: The Golden Ratio,https://plus.maths.org/myths-maths-golden-ratio,plus.maths.org,238,77,,2026-12-13T07:04:43
+50927911,60,Superconductivity in High-Pressure Hydrides confirmed near the ice point,https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides,mpic.de,24,8,,2026-12-16T23:36:45
