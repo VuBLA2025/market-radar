@@ -1,61 +1,61 @@
 id,rank,title,url,domain,points,comments,author,posted_at
-50940325,1,Mistral 5 Nano and Flash,https://mistral.ai/news/mistral-5/,mistral.ai,1146,314,,2026-12-17T18:33:57
-50936183,2,Bill C-22's passage is a generational mistake,https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake,openmedia.org,1390,388,,2026-12-17T14:24:52
-50947153,3,The Hacker News community in your city,https://meet.hn,meet.hn,21,3,,2026-12-18T04:55:30
-50931799,4,"Gmail ""Send as"" for third-party accounts is staying",https://support.google.com/mail/answer/17101213?hl=en,support.google.com,174,82,,2026-12-17T06:42:36
-50942394,5,Keycloak authentication bypass/account takeover vulnerability,https://nvd.nist.gov/vuln/detail/cve-2026-127227,nvd.nist.gov,320,96,,2026-12-17T20:44:55
-50936753,6,Goodbye Electron: Native desktop and web on Rune,https://opencode.ai/changelog/v2.6.0,opencode.ai,877,508,,2026-12-17T15:01:06
-50924121,7,Internet Friends,https://xkcd.com/3338/,xkcd.com,2333,463,,2026-12-16T18:53:47
-50945279,8,Mathocalypse Tracker,https://defensesindepth.bio/mathocalypse-tracker/,defensesindepth.bio,106,84,,2026-12-18T00:33:39
-50946331,9,Formally Verifying Signal's Security at the Machine-Code Level,https://arxiv.org/abs/2612.26424,arxiv.org,36,7,,2026-12-18T02:53:49
-50939439,10,"1Password autofill leaked name, email and partial card numbers",https://www.terra.security/blog/1leak-1password-autofill-leak,terra.security,396,191,,2026-12-17T17:43:42
-50942178,11,"Magnolia, a free post-quantum CA operated in Europe",https://blog.magnolia-ca.eu/hello/,blog.magnolia-ca.eu,226,33,,2026-12-17T20:30:57
-50938868,12,Claude Conjectures,https://www.anthropic.com/conjectures,anthropic.com,547,319,,2026-12-17T17:05:34
-50930817,13,Unshredding the Epstein Files,https://thijs.net/posts/epstein-files-unshredded,thijs.net,536,207,,2026-12-17T04:44:07
-50945268,14,Π1: Expanding the Horizon of Physical Autonomy,https://www.pi.website/blog/pi1,pi.website,79,20,,2026-12-18T00:32:18
-50934614,15,UK House of Lords to be scrapped in Burnham's 10-year plan,https://www.bbc.co.uk/news/live/c6n4e8gd77yrt,bbc.co.uk,318,337,,2026-12-17T12:12:01
-50935913,16,BX3D Engine for NES,https://www.bxfoundry.com/bx3d/,bxfoundry.com,157,23,,2026-12-17T14:05:39
-50928360,17,Google Search now forcing login after 30 results,https://www.seroundtable.com/google-search-login-30-results-42783.html,seroundtable.com,434,239,,2026-12-17T00:17:40
-50936177,18,Ask HN: Google disabled my company's billing mail out of the blue,https://news.ycombinator.com/item?id=50936177,news.ycombinator.com (Ask/Show HN),666,260,,2026-12-17T14:24:41
-50946046,19,"GCC, Clang and Rust string sorting is quadratically slow",https://github.com/tczajka/slow-sort,github.com,21,7,,2026-12-18T02:14:33
-50925154,20,Own Your Phone,https://www.ownyourphone.org/,ownyourphone.org,1779,510,,2026-12-16T19:58:25
-50931374,21,Reflections on xkcd's “Internet Friends”,https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/,standingpad.org,495,344,,2026-12-17T05:55:27
-50926093,22,Evolving a Coding Font for Astigmatism,https://healeycodes.com/evolving-a-coding-font-for-astigmatism,healeycodes.com,210,57,,2026-12-16T21:03:11
-50942629,23,Sprites (YC W22) is hiring an AI harness engineer in San Francisco,https://www.workatastartup.com/jobs/131519,workatastartup.com,0,0,,2026-12-17T21:00:10
-50944081,24,"Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",https://github.com/FedNazar/KittenRed,github.com,64,17,,2026-12-17T22:46:15
-50940786,25,Mojo v1.3.0,https://mojolang.org/releases/v1.3.0/,mojolang.org,125,44,,2026-12-17T19:02:31
-50927911,26,Superconductivity in high-pressure hydrides confirmed near the ice point,https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides,mpic.de,122,96,,2026-12-16T23:36:45
-50941287,27,Show HN: Whiteboard (YC W26) – code review for the 10k-line PR,https://whiteboard.build/,whiteboard.build,46,18,,2026-12-17T19:35:30
-50946994,28,Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999,https://www.gr.inc/releases/relic,gr.inc,6,4,,2026-12-18T04:32:10
-50936130,29,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection,https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp,github.com,233,99,,2026-12-17T14:22:02
-50938897,30,Go 1.28 Release Candidate is released,https://go.dev/doc/go1.28,go.dev,188,74,,2026-12-17T17:08:18
-50937027,31,USB Lidar,https://github.com/RemiFM/USB-LiDAR-VL53L9,github.com,210,50,,2026-12-17T15:17:25
-50926759,32,"Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",https://hexagonmath.org/2612.03048v1,hexagonmath.org,119,34,,2026-12-16T21:53:18
-50943885,33,"Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",https://lukstei.com/dsh-plugins/,lukstei.com,55,7,,2026-12-17T22:30:17
-50924202,34,The end of Anna's Archive,https://annas-archive.gl/,annas-archive.gl,3879,1082,,2026-12-16T18:58:40
-50943225,35,macOS securityd hands the System keychain master key to any process,https://seriot.ch/security/macos_securityd_system.html,seriot.ch,39,6,,2026-12-17T21:44:11
-50946743,36,Show HN: FusionAuth Experimental Agent Sandbox,https://free-tier-control-plane-production.up.railway.app/,free-tier-control-plane-production.up.railway.app,4,0,,2026-12-18T03:51:11
-50932152,37,Bumbition – An alternative route to success in life,https://www.noahpinion.blog/p/bumbition,noahpinion.blog,127,76,,2026-12-17T07:21:02
-50946711,38,Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement,https://arxiv.org/abs/2611.29513,arxiv.org,4,0,,2026-12-18T03:46:18
-50936289,39,Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM,https://openii.gs/,openii.gs,53,16,,2026-12-17T14:31:16
-50938459,40,WebKit Features for Safari 27.3,https://webkit.org/blog/18661/webkit-features-for-safari-27-3/,webkit.org,91,63,,2026-12-17T16:40:27
-50942882,41,Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration,https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050,annualreviews.org,49,42,,2026-12-17T21:19:51
-50944080,42,Pangram Bounty Claimed,https://www.pangram.com/blog/false-positive-bounty-update-2026,pangram.com,186,140,,2026-12-17T22:46:08
-50939678,43,Ask HN: How should I securely shred documents now?,https://news.ycombinator.com/item?id=50939678,news.ycombinator.com (Ask/Show HN),37,107,,2026-12-17T17:58:11
-50935626,44,"If AI takes all the jobs, what will people do all day?",https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day,economist.com,120,334,,2026-12-17T13:40:46
-50925327,45,Why is YouTube buffering on my 2 Gbps fiber?,https://cabrinha.engineering/writing/why-is-youtube-buffering/,cabrinha.engineering,96,34,,2026-12-16T20:09:00
-50938821,46,The Shrinking Half-Life of an Inference Advantage,https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage,edwingao.com,55,6,,2026-12-17T17:02:18
-50890124,47,Pixel art for an incompetent artist,https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/,jonashietala.se,245,126,,2026-12-14T14:03:28
-50935726,48,Christianity as an alignment technology,https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology,asteriskmag.com,116,220,,2026-12-17T13:50:11
-50944071,49,"Show HN: Dotplane, SQL editor with built-in data analysis",https://dotplane.ai/app,dotplane.ai,10,3,,2026-12-17T22:45:21
-50944031,50,Run Gemma 4 faster on desktop with new LiteRT accelerators,https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/,developers.googleblog.com,12,1,,2026-12-17T22:41:27
-50900902,51,FreeBSD 15.2,https://www.freebsd.org/releases/15.2R/relnotes/,freebsd.org,261,73,,2026-12-15T04:20:48
-50935374,52,"Former VirtualBox developers looking at creating a fork so it won't ""perish""",https://www.phoronix.com/news/VirtualBox-Fork-Likely,phoronix.com,61,9,,2026-12-17T13:20:29
-50938539,53,Google suspended our whole GCP project on a suspected Gemini terms violation,https://canarics.com/blog/google-suspended-our-gcp-project,canarics.com,421,188,,2026-12-17T16:45:43
-50933107,54,"Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",https://news.ycombinator.com/item?id=50933107,news.ycombinator.com (Ask/Show HN),725,334,,2026-12-17T09:18:12
-50945211,55,"0prompt – Automated red-teaming, prompt injection, for LLM endpoints",https://github.com/12123124/0prompt,github.com,7,1,,2026-12-18T00:26:19
-50945080,56,Astra 6.3 became a quindecillionaire on Vending-Bench 2,https://andonlabs.com/blog/astra-breaks-vending-bench-2,andonlabs.com,34,8,,2026-12-18T00:10:41
-50936869,57,Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench,https://www.impulselabs.ai/,impulselabs.ai,29,3,,2026-12-17T15:08:05
-50926931,58,Windscribe Is Leaving Canada,https://windscribe.com/blog/windscribe-is-leaving-canada/,windscribe.com,864,185,,2026-12-16T22:05:48
-50945047,59,MLIR Visualization Tool,https://github.com/sriramster/MLIRViz,github.com,7,1,,2026-12-18T00:08:00
-50932572,60,Our buildings have grown uglier,https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture,worksinprogress.news,122,142,,2026-12-17T08:09:41
+50950000,1,IP address retention by ISPs approved in Germany,https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328,bundestag.de,169,112,,2026-12-18T11:30:32
+50950460,2,Show HN: Everything Is Shit Now,https://enshittification.peng.ly/,enshittification.peng.ly,58,18,,2026-12-18T12:24:05
+50948647,3,"Lies, Damned Lies, and AI Benchmarks",https://hamel.dev/blog/posts/benchmarks/,hamel.dev,166,63,,2026-12-18T08:44:07
+50947153,4,The Hacker News community in your city,https://meet.hn,meet.hn,532,191,,2026-12-18T04:55:30
+50947421,5,"NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",https://github.com/jonathanmuller/NoModem,github.com,348,93,,2026-12-18T05:40:48
+50940325,6,Mistral 5 Nano and Flash,https://mistral.ai/news/mistral-5/,mistral.ai,1460,360,,2026-12-17T18:33:57
+50936183,7,Bill C-22's passage is a generational mistake,https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake,openmedia.org,1543,425,,2026-12-17T14:24:52
+50950255,8,Glasskube (YC S24) Is Hiring a Founding GTM in Chicago,https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm,ycombinator.com,0,0,,2026-12-18T12:01:11
+50947359,9,Open-source ~30 MB Go alternative to OpenAI Skydive,https://github.com/web-casa/divemakeup,github.com,159,76,,2026-12-18T05:30:04
+50931799,10,"Gmail ""Send as"" for third-party accounts is staying",https://support.google.com/mail/answer/17101213?hl=en,support.google.com,358,149,,2026-12-17T06:42:36
+50936753,11,Goodbye Electron: Native desktop and web on Rune,https://opencode.ai/changelog/v2.6.0,opencode.ai,963,557,,2026-12-17T15:01:06
+50942394,12,Keycloak authentication bypass/account takeover vulnerability,https://nvd.nist.gov/vuln/detail/cve-2026-127227,nvd.nist.gov,403,127,,2026-12-17T20:44:55
+50946331,13,Formally Verifying Signal's Security at the Machine-Code Level,https://arxiv.org/abs/2612.26424,arxiv.org,135,28,,2026-12-18T02:53:49
+50946561,14,My first hardware project in Shenzhen,https://livingmechanisms.com/blog/piaf-in-shenzhen/,livingmechanisms.com,134,60,,2026-12-18T03:26:32
+50930817,15,Unshredding the Epstein Files,https://thijs.net/posts/epstein-files-unshredded,thijs.net,750,271,,2026-12-17T04:44:07
+50942178,16,"Magnolia, a free post-quantum CA operated in Europe",https://blog.magnolia-ca.eu/hello/,blog.magnolia-ca.eu,408,52,,2026-12-17T20:30:57
+50939439,17,"1Password autofill leaked name, email and partial card numbers",https://www.terra.security/blog/1leak-1password-autofill-leak,terra.security,503,246,,2026-12-17T17:43:42
+50946994,18,Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999,https://www.gr.inc/releases/relic,gr.inc,80,33,,2026-12-18T04:32:10
+50948678,19,Show HN: Fredrin.com – The Multiplayer Software Factory,https://www.fredrin.com,fredrin.com,28,20,,2026-12-18T08:48:20
+50944080,20,Pangram Bounty Claimed,https://www.pangram.com/blog/false-positive-bounty-update-2026,pangram.com,250,194,,2026-12-17T22:46:08
+50938868,21,Claude Conjectures,https://www.anthropic.com/conjectures,anthropic.com,619,370,,2026-12-17T17:05:34
+50925154,22,Own Your Phone,https://www.ownyourphone.org/,ownyourphone.org,1866,530,,2026-12-16T19:58:25
+50934614,23,UK House of Lords to be scrapped in Burnham's 10-year plan,https://www.bbc.co.uk/news/live/c6n4e8gd77yrt,bbc.co.uk,409,469,,2026-12-17T12:12:01
+50924121,24,Internet Friends,https://xkcd.com/3338/,xkcd.com,3022,625,,2026-12-16T18:53:47
+50950472,25,Ask HN: Should HN have its own /meet page?,https://news.ycombinator.com/item?id=50950472,news.ycombinator.com (Ask/Show HN),9,2,,2026-12-18T12:25:18
+50945279,26,Mathocalypse Tracker,https://defensesindepth.bio/mathocalypse-tracker/,defensesindepth.bio,180,137,,2026-12-18T00:33:39
+50945268,27,Π1: Expanding the Horizon of Physical Autonomy,https://www.pi.website/blog/pi1,pi.website,130,49,,2026-12-18T00:32:18
+50936177,28,Ask HN: Google disabled my company's billing mail out of the blue,https://news.ycombinator.com/item?id=50936177,news.ycombinator.com (Ask/Show HN),728,293,,2026-12-17T14:24:41
+50946046,29,"GCC, Clang and Rust string sorting is quadratically slow",https://github.com/tczajka/slow-sort,github.com,88,38,,2026-12-18T02:14:33
+50935913,30,BX3D Engine for NES,https://www.bxfoundry.com/bx3d/,bxfoundry.com,209,34,,2026-12-17T14:05:39
+50926093,31,Evolving a Coding Font for Astigmatism,https://healeycodes.com/evolving-a-coding-font-for-astigmatism,healeycodes.com,263,70,,2026-12-16T21:03:11
+50928360,32,Google Search now forcing login after 30 results,https://www.seroundtable.com/google-search-login-30-results-42783.html,seroundtable.com,522,295,,2026-12-17T00:17:40
+50940786,33,Mojo v1.3.0,https://mojolang.org/releases/v1.3.0/,mojolang.org,153,58,,2026-12-17T19:02:31
+50924202,34,The end of Anna's Archive,https://annas-archive.gl/,annas-archive.gl,3928,1093,,2026-12-16T18:58:40
+50936130,35,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection,https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp,github.com,247,108,,2026-12-17T14:22:02
+50938897,36,Go 1.28 Release Candidate is released,https://go.dev/doc/go1.28,go.dev,211,84,,2026-12-17T17:08:18
+50927911,37,Superconductivity in high-pressure hydrides confirmed near the ice point,https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides,mpic.de,138,102,,2026-12-16T23:36:45
+50937027,38,USB Lidar,https://github.com/RemiFM/USB-LiDAR-VL53L9,github.com,222,53,,2026-12-17T15:17:25
+50943225,39,macOS securityd hands the System keychain master key to any process,https://seriot.ch/security/macos_securityd_system.html,seriot.ch,87,20,,2026-12-17T21:44:11
+50948271,40,What Should Students of Machine Learning Still Learn?,https://arxiv.org/abs/2612.28743,arxiv.org,53,51,,2026-12-18T07:55:04
+50949205,41,"When the U.S. Military Implemented AI, Civilian Deaths Rose",https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/,theintercept.com,20,0,,2026-12-18T09:50:47
+50941287,42,Show HN: Whiteboard (YC W26) – code review for the 10k-line PR,https://whiteboard.build/,whiteboard.build,54,21,,2026-12-17T19:35:30
+50950142,43,Hackers Frustrated Newest PHP Exploit Only Works on Versions Released After 2022,https://bloatberg.com/2026/12/17/hackers-frustrated-newest-php-exploit-only-works-on-versions-released-after-2022,bloatberg.com,8,0,,2026-12-18T11:48:45
+50944081,44,"Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",https://github.com/FedNazar/KittenRed,github.com,70,24,,2026-12-17T22:46:15
+50947972,45,Pgvector in Production: What Nobody Tells You,https://xahidex.com/blog/pgvector-in-production,xahidex.com,23,10,,2026-12-18T07:13:02
+50926759,46,"Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",https://hexagonmath.org/2612.03048v1,hexagonmath.org,122,39,,2026-12-16T21:53:18
+50932152,47,Bumbition – An alternative route to success in life,https://www.noahpinion.blog/p/bumbition,noahpinion.blog,146,80,,2026-12-17T07:21:02
+50950493,48,The irony behind Anna's Archive shutdown,https://carette.xyz/posts/money_vs_justice/,carette.xyz,6,0,,2026-12-18T12:27:33
+50946711,49,Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement,https://arxiv.org/abs/2611.29513,arxiv.org,23,2,,2026-12-18T03:46:18
+50948957,50,"Show HN: WiseTom, a personal tutor that helps you learn and remember anything",https://wisetom.com/practice/,wisetom.com,5,0,,2026-12-18T09:22:35
+50943885,51,"Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",https://lukstei.com/dsh-plugins/,lukstei.com,71,12,,2026-12-17T22:30:17
+50931374,52,Reflections on xkcd's “Internet Friends”,https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/,standingpad.org,542,375,,2026-12-17T05:55:27
+50950056,53,Today is my last day at Anthropic,https://twitter.com/RyanRodemoyer2/status/2130823612852523146,twitter.com,9,2,,2026-12-18T11:38:29
+50935626,54,"If AI takes all the jobs, what will people do all day?",https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day,economist.com,147,400,,2026-12-17T13:40:46
+50938459,55,WebKit Features for Safari 27.3,https://webkit.org/blog/18661/webkit-features-for-safari-27-3/,webkit.org,91,67,,2026-12-17T16:40:27
+50949306,56,"Avengers, Dune and Harry Potter Got a Pirate Site Blockade Before Their Release",https://torrentfreak.com/avengers-dune-and-harry-potter-got-a-pirate-site-blockade-before-their-release/,torrentfreak.com,16,0,,2026-12-18T10:02:28
+50925327,57,Why is YouTube buffering on my 2 Gbps fiber?,https://cabrinha.engineering/writing/why-is-youtube-buffering/,cabrinha.engineering,117,40,,2026-12-16T20:09:00
+50900902,58,FreeBSD 15.2,https://www.freebsd.org/releases/15.2R/relnotes/,freebsd.org,266,75,,2026-12-15T04:20:48
+50890124,59,Pixel art for an incompetent artist,https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/,jonashietala.se,261,134,,2026-12-14T14:03:28
+50926931,60,Windscribe Is Leaving Canada,https://windscribe.com/blog/windscribe-is-leaving-canada/,windscribe.com,876,193,,2026-12-16T22:05:48
