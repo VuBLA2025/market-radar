@@ -2671,6 +2671,22 @@
     "avg_comments": 166.0,
     "top_domain": "github.com"
    }
+  },
+  {
+   "at": "2026-12-19T21:28:26+00:00",
+   "books": {
+    "count": 1000,
+    "avg_price": 35.07,
+    "in_stock_pct": 100.0,
+    "avg_rating": 2.92
+   },
+   "hn": {
+    "count": 60,
+    "avg_points": 278.7,
+    "max_points": 1564,
+    "avg_comments": 116.9,
+    "top_domain": "news.ycombinator.com (Ask/Show HN)"
+   }
   }
  ]
 }
