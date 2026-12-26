@@ -1,61 +1,61 @@
 id,rank,title,url,domain,points,comments,author,posted_at
-51052051,1,Freenet 1.0,https://freenet.org/about/news/freenet-1-0/,freenet.org,919,312,,2026-12-25T18:01:56
-51053147,2,Ask HN: What fiction books have you been reading in 2026?,https://news.ycombinator.com/item?id=51053147,news.ycombinator.com (Ask/Show HN),292,505,,2026-12-25T19:53:20
-51055742,3,Thin NbP wires outperform copper in computer chips,https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/,asminternational.org,51,31,,2026-12-26T00:39:14
-51054158,4,End of an Era,https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era,highcaffeinecontent.com,205,201,,2026-12-25T21:29:57
-51050669,5,Inference Cooperative,https://docs.inference.coop/,docs.inference.coop,334,118,,2026-12-25T15:49:54
-51057482,6,"Goodbye, Indie Hacking",https://www.coryzue.com/writing/the-end-of-an-era/,coryzue.com,55,31,,2026-12-26T04:40:48
-51052363,7,Astronauts conduct Christmas Eve spacewalk to repair ISS,https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/,washingtonpost.com,154,15,,2026-12-25T18:32:19
-51054657,8,150 Years of the Telephone,https://spectrum.ieee.org/ieee-150-years-telephone,spectrum.ieee.org,80,24,,2026-12-25T22:34:07
-51056331,9,In-browser STM32 bare metal Arduino-like IDE,https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/,eevblog.com,28,2,,2026-12-26T01:53:14
-51046184,10,A proposal for a new KDE design system,https://thelibre.news/a-proposal-for-a-new-kde-styling-system/,thelibre.news,148,80,,2026-12-25T04:38:21
-51049398,11,The Grug Brained Developer (2022),https://grugbrain.dev/,grugbrain.dev,620,198,,2026-12-25T13:35:44
-51051998,12,World's largest telescope dome perform its first half-turn,https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912,nautil.us,108,40,,2026-12-25T17:57:49
-51056627,13,FTLC is a _fast_ C and C++ compiler,https://github.com/rysana-os/ftlc,github.com,12,3,,2026-12-26T02:35:56
-51053272,14,I Built a Ruby Compiler,https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/,mpov.timmorgan.org,124,77,,2026-12-25T20:05:39
-51053511,15,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",https://github.com/daedlock/hyperbox,github.com,151,80,,2026-12-25T20:26:59
-51047663,16,C-Portify: USB-B to USB-C conversion kit,https://github.com/1c3d1v3r/C-Portify,github.com,179,43,,2026-12-25T09:12:35
-51052301,17,Challenging projects every programmer should try (2019),https://austinhenley.com/blog/challengingprojects.html,austinhenley.com,160,82,,2026-12-25T18:26:27
-51051835,18,Leonard Bernstein – What is a Melody? [video],https://www.youtube.com/watch?v=rytQgMhjh5I,youtube.com,94,12,,2026-12-25T17:44:51
-51049767,19,Post-Millennium Problem 1,https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/,johncarlosbaez.wordpress.com,128,52,,2026-12-25T14:11:51
-51050528,20,Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?,https://news.ycombinator.com/item?id=51050528,news.ycombinator.com (Ask/Show HN),283,191,,2026-12-25T15:34:21
-51054983,21,Evil Attractor States in LLMs,https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms,lesswrong.com,157,101,,2026-12-25T23:17:07
-51048642,22,The Teletext Museum,https://teletext.mb21.co.uk/,teletext.mb21.co.uk,59,15,,2026-12-25T12:03:11
-51050196,23,Found a backdoor on my NixOS laptop,https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793,discourse.nixos.org,550,446,,2026-12-25T14:59:10
-51053188,24,Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails,https://twitter.com/_sholtodouglas/status/2136543791209455758,twitter.com,303,185,,2026-12-25T19:58:31
-51055724,25,Dolphin Progress Release 2612,https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/,dolphin-emu.org,89,20,,2026-12-26T00:37:41
-51051727,26,How Google builds a data center supply chain AI platform with ADK and MCP,https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/,developers.googleblog.com,63,3,,2026-12-25T17:35:19
-51048204,27,"A V.92 software modem that connects to real modems, plus the BBS",https://github.com/D-Modem,github.com,67,13,,2026-12-25T10:52:14
-51055548,28,Hardening Neural Networks for Space,https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/,bair.berkeley.edu,27,4,,2026-12-26T00:19:57
-51056536,29,"The Coming Technological Singularity, Vernor Vinge (1993)",https://mindstalk.net/vinge/vinge-sing.html,mindstalk.net,31,8,,2026-12-26T02:23:44
-51049698,30,"Ladybird 2026.52.0 (alpha); password manager improvements, among others",https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0,github.com,154,55,,2026-12-25T14:05:26
-51027595,31,Open-source AI backers are organizing for a Washington fight,https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight,semafor.com,1908,690,,2026-12-23T19:17:45
-51053113,32,Hy4.1 Flash,https://github.com/Tencent-Hunyuan/Hy4.1-flash,github.com,144,39,,2026-12-25T19:50:33
-51057166,33,Show HN: Sparkish – a Mac-native control plane for DGX Sparks,https://github.com/ajensenwaud/sparkish,github.com,4,0,,2026-12-26T03:48:53
-51051890,34,Show HN: Rogue – Edit open-weight language models without using a refusal vector,https://github.com/italianconcerto/roguelm,github.com,76,10,,2026-12-25T17:48:18
-51025885,35,Shellvetica,https://eieio.games/shellvetica/,eieio.games,1448,168,,2026-12-23T17:13:48
-51051252,36,Show HN: Rejigged - New Designs from Technic sets you already own,https://rejigged.app/,rejigged.app,78,22,,2026-12-25T16:49:28
-51045657,37,"Anacron was backdoored, what now",https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/,codon.org.uk,269,171,,2026-12-25T03:05:17
-51055600,38,Bash is the only tool a coding agent needs,https://ytimesy.com/blog/bash-only,ytimesy.com,93,88,,2026-12-26T00:25:10
-51052017,39,What makes a quantum programming language?,https://abhamra.com/blog/what-makes-a-quantum-pl/,abhamra.com,52,10,,2026-12-25T17:59:16
-51050983,40,Ask HN: Christmas HN Edition?,https://news.ycombinator.com/item?id=51050983,news.ycombinator.com (Ask/Show HN),150,58,,2026-12-25T16:21:43
-51052794,41,Jev 1.16,https://typesafe.ai/blog/jev-1-16,typesafe.ai,156,86,,2026-12-25T19:15:02
-51049564,42,A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker,https://progklub.si/news/programmable-christmas-tree/,progklub.si,47,5,,2026-12-25T13:50:14
-51048325,43,KFC Japan breach exposes up to 17.45M app accounts,https://japan.kfc.co.jp/news_release/8208,japan.kfc.co.jp,243,169,,2026-12-25T11:12:12
-51046929,44,CollectWise (YC F24) Is Hiring,https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure,ycombinator.com,0,0,,2026-12-25T07:01:20
-51057756,45,Are You a Verified Human?,https://www.fsf.org/blogs/community/2026-verified-human,fsf.org,4,0,,2026-12-26T05:33:15
-51050386,46,Ask HN: Cyberattacks and data breaches – what do you do?,https://news.ycombinator.com/item?id=51050386,news.ycombinator.com (Ask/Show HN),114,85,,2026-12-25T15:19:36
-51049880,47,Coinbase Hack – $80M+ Stolen,https://crypto.news/coinbase-confirms-corporate-funds-theft/,crypto.news,285,111,,2026-12-25T14:24:43
-51056936,48,Christmas bar should be red and white,https://news.ycombinator.com/item?id=51056936,news.ycombinator.com (Ask/Show HN),6,2,,2026-12-26T03:16:29
-51045551,49,Zerotier Data Security Incident,https://status.zerotier.com/posts/details/PEAUZTB,status.zerotier.com,196,78,,2026-12-25T02:49:27
-51057520,50,The night sky will change dramatically if SpaceX launches 1M AI data centers,https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers,npr.org,7,2,,2026-12-26T04:47:39
-51048999,51,France suspends online fine payments after ANSSI confirms compromise,https://hol.org/blog/france-antai-amendes-fine-payment-suspended,hol.org,157,53,,2026-12-25T12:52:34
-51057289,52,Roku's home screen is recommending Fox apps following acquisition,https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/,arstechnica.com,9,0,,2026-12-26T04:09:37
-51052117,53,LiveWhere: What is it like to live there?,https://livewhere.ilias.in/,livewhere.ilias.in,29,16,,2026-12-25T18:06:58
-51056347,54,Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index,https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6,artificialanalysis.ai,78,92,,2026-12-26T01:55:21
-51050915,55,"Show HN: ""Full Weights"" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",https://github.com/cr0sh/leo-public,github.com,33,8,,2026-12-25T16:15:17
-51041924,56,Backdoor in upstream anacron since Dec 2025,https://www.openwall.com/lists/oss-security/2026/12/24/12,openwall.com,715,287,,2026-12-24T19:48:05
-51056597,57,Iran vows to destroy US AI infrastructure if war resumes,https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes,foxnews.com,18,25,,2026-12-26T02:32:50
-51046539,58,"Evenlab, a new color space",https://meetevenlab.vercel.app/,meetevenlab.vercel.app,128,42,,2026-12-25T05:54:30
-51046821,59,Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux,https://regolith-desktop.com/,regolith-desktop.com,87,62,,2026-12-25T06:44:12
-51056117,60,SpaceX is training a 3.6T looped model on 220k GB300s,https://twitter.com/elonmusk/status/2136508265571721228,twitter.com,30,9,,2026-12-26T01:23:46
+51059526,1,Show HN: Touch screens for Home Assistant – esphome / lvgl,https://github.com/MaxGramser/homeassistant_espscreen,github.com,87,17,,2026-12-26T10:26:18
+51052051,2,Freenet 1.0,https://freenet.org/about/news/freenet-1-0/,freenet.org,1247,439,,2026-12-25T18:01:56
+51053147,3,Ask HN: What fiction books have you been reading in 2026?,https://news.ycombinator.com/item?id=51053147,news.ycombinator.com (Ask/Show HN),484,724,,2026-12-25T19:53:20
+51054158,4,End of an Era,https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era,highcaffeinecontent.com,587,509,,2026-12-25T21:29:57
+51058181,5,Happy Eyeballs v3 in Firefox,https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00,datatracker.ietf.org,96,57,,2026-12-26T06:49:32
+51059804,6,London's facial recognition cameras blur the lines between security and privacy,https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr,cnn.com,64,58,,2026-12-26T11:10:31
+51058956,7,Glibc cbrt is not monotonic,https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic,nick-black.com,21,2,,2026-12-26T08:55:13
+51055742,8,Thin NbP wires outperform copper in computer chips,https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/,asminternational.org,105,64,,2026-12-26T00:39:14
+51060154,9,"9 Mothers (YC P26) Is Hiring in Austin, TX",https://9mothers.com/careers,9mothers.com,0,0,,2026-12-26T12:00:09
+51050669,10,Inference Cooperative,https://docs.inference.coop/,docs.inference.coop,394,134,,2026-12-25T15:49:54
+51058031,11,Abandonment of safe medical advice by LLMs under patient resistance,https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F,science.org,102,116,,2026-12-26T06:21:09
+51052363,12,Astronauts conduct Christmas Eve spacewalk to repair ISS,https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/,washingtonpost.com,193,26,,2026-12-25T18:32:19
+51046184,13,A proposal for a new KDE design system,https://thelibre.news/a-proposal-for-a-new-kde-styling-system/,thelibre.news,273,136,,2026-12-25T04:38:21
+51049398,14,The Grug Brained Developer (2022),https://grugbrain.dev/,grugbrain.dev,688,211,,2026-12-25T13:35:44
+51054657,15,150 Years of the Telephone,https://spectrum.ieee.org/ieee-150-years-telephone,spectrum.ieee.org,113,35,,2026-12-25T22:34:07
+51053272,16,I Built a Ruby Compiler,https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/,mpov.timmorgan.org,168,96,,2026-12-25T20:05:39
+51047663,17,C-Portify: USB-B to USB-C conversion kit,https://github.com/1c3d1v3r/C-Portify,github.com,238,76,,2026-12-25T09:12:35
+51051998,18,World's largest telescope dome perform its first half-turn,https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912,nautil.us,139,65,,2026-12-25T17:57:49
+51058093,19,Bookworm is a 3D PDF reader,https://github.com/resarytrew/bookworm,github.com,49,13,,2026-12-26T06:32:15
+51056331,20,In-browser STM32 bare metal Arduino-like IDE,https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/,eevblog.com,59,8,,2026-12-26T01:53:14
+51051835,21,Leonard Bernstein – What is a Melody? [video],https://www.youtube.com/watch?v=rytQgMhjh5I,youtube.com,143,16,,2026-12-25T17:44:51
+51052301,22,Challenging projects every programmer should try (2019),https://austinhenley.com/blog/challengingprojects.html,austinhenley.com,222,102,,2026-12-25T18:26:27
+51027595,23,Open-source AI backers are organizing for a Washington fight,https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight,semafor.com,1967,704,,2026-12-23T19:17:45
+51049767,24,Post-Millennium Problem 1,https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/,johncarlosbaez.wordpress.com,158,66,,2026-12-25T14:11:51
+51050528,25,Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?,https://news.ycombinator.com/item?id=51050528,news.ycombinator.com (Ask/Show HN),330,221,,2026-12-25T15:34:21
+51025885,26,Shellvetica,https://eieio.games/shellvetica/,eieio.games,1464,168,,2026-12-23T17:13:48
+51058253,27,"SonicBoom-v0.2.0, Vulkan and compacted SBoM",https://hardenedvault.com/articles/sonicboom-v0-2-0,hardenedvault.com,35,0,,2026-12-26T07:02:46
+51048204,28,"A V.92 software modem that connects to real modems, plus the BBS",https://github.com/D-Modem,github.com,94,18,,2026-12-25T10:52:14
+51060211,29,A Year of GrapheneOS,https://mossward.li/articles/a-year-of-grapheneos/,mossward.li,8,1,,2026-12-26T12:09:13
+51048642,30,The Teletext Museum,https://teletext.mb21.co.uk/,teletext.mb21.co.uk,81,26,,2026-12-25T12:03:11
+51048642,31,The Teletext Museum,https://teletext.mb21.co.uk/,teletext.mb21.co.uk,81,26,,2026-12-25T12:03:11
+51053188,32,Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails,https://twitter.com/_sholtodouglas/status/2136543791209455758,twitter.com,413,268,,2026-12-25T19:58:31
+51049698,33,"Ladybird 2026.52.0 (alpha); password manager improvements, among others",https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0,github.com,197,65,,2026-12-25T14:05:26
+51045657,34,"Anacron was backdoored, what now",https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/,codon.org.uk,283,178,,2026-12-25T03:05:17
+51050196,35,Found a backdoor on my NixOS laptop,https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793,discourse.nixos.org,612,483,,2026-12-25T14:59:10
+51051727,36,How Google builds a data center supply chain AI platform with ADK and MCP,https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/,developers.googleblog.com,74,6,,2026-12-25T17:35:19
+51056536,37,"The Coming Technological Singularity, Vernor Vinge (1993)",https://mindstalk.net/vinge/vinge-sing.html,mindstalk.net,47,15,,2026-12-26T02:23:44
+51053113,38,Hy4.1 Flash,https://github.com/Tencent-Hunyuan/Hy4.1-flash,github.com,182,53,,2026-12-25T19:50:33
+51057625,39,OpenPOL: An open project to build an AI that belongs to everyone,https://github.com/openpol-world/openpol,github.com,9,1,,2026-12-26T05:06:00
+51051890,40,Show HN: Rogue – Edit open-weight language models without using a refusal vector,https://github.com/italianconcerto/roguelm,github.com,84,12,,2026-12-25T17:48:18
+51055548,41,Hardening Neural Networks for Space,https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/,bair.berkeley.edu,36,7,,2026-12-26T00:19:57
+51054983,42,Evil Attractor States in LLMs,https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms,lesswrong.com,226,147,,2026-12-25T23:17:07
+51051252,43,Show HN: Rejigged - New Designs from Technic sets you already own,https://rejigged.app/,rejigged.app,86,23,,2026-12-25T16:49:28
+51058586,44,FreeBSD 15.2-Release Announcement,https://www.freebsd.org/releases/15.2R/announce/,freebsd.org,21,4,,2026-12-26T07:50:12
+51055724,45,Dolphin Progress Release 2612,https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/,dolphin-emu.org,124,24,,2026-12-26T00:37:41
+51052017,46,What makes a quantum programming language?,https://abhamra.com/blog/what-makes-a-quantum-pl/,abhamra.com,55,10,,2026-12-25T17:59:16
+51048325,47,KFC Japan breach exposes up to 17.45M app accounts,https://japan.kfc.co.jp/news_release/8208,japan.kfc.co.jp,255,180,,2026-12-25T11:12:12
+51045551,48,Zerotier Data Security Incident,https://status.zerotier.com/posts/details/PEAUZTB,status.zerotier.com,200,80,,2026-12-25T02:49:27
+51049564,49,A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker,https://progklub.si/news/programmable-christmas-tree/,progklub.si,53,6,,2026-12-25T13:50:14
+51058504,50,"860k Travellers' Data, Passport Details Exposed: South Korea's Customs System",https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079,ibtimes.sg,18,0,,2026-12-26T07:37:00
+51050983,51,Ask HN: Christmas HN Edition?,https://news.ycombinator.com/item?id=51050983,news.ycombinator.com (Ask/Show HN),155,62,,2026-12-25T16:21:43
+51057430,52,"Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",https://github.com/frizzoot/Scuro,github.com,6,2,,2026-12-26T04:32:09
+51050386,53,Ask HN: Cyberattacks and data breaches – what do you do?,https://news.ycombinator.com/item?id=51050386,news.ycombinator.com (Ask/Show HN),122,96,,2026-12-25T15:19:36
+51041924,54,Backdoor in upstream anacron since Dec 2025,https://www.openwall.com/lists/oss-security/2026/12/24/12,openwall.com,722,290,,2026-12-24T19:48:05
+51049880,55,Coinbase Hack – $80M+ Stolen,https://crypto.news/coinbase-confirms-corporate-funds-theft/,crypto.news,294,116,,2026-12-25T14:24:43
+51059460,56,Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml,https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061,discuss.ocaml.org,7,0,,2026-12-26T10:14:27
+51053815,57,Roughly Here: Finds where you are from network delay alone,https://roughlyhere.com/,roughlyhere.com,22,10,,2026-12-25T20:55:43
+51052794,58,Jev 1.16,https://typesafe.ai/blog/jev-1-16,typesafe.ai,174,88,,2026-12-25T19:15:02
+51048999,59,France suspends online fine payments after ANSSI confirms compromise,https://hol.org/blog/france-antai-amendes-fine-payment-suspended,hol.org,162,57,,2026-12-25T12:52:34
+51036098,60,Dutch court orders Meta to halt sales of smart glasses in the Netherlands,https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/,reuters.com,995,1139,,2026-12-24T11:23:22
