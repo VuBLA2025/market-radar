@@ -1,61 +1,61 @@
 id,rank,title,url,domain,points,comments,author,posted_at
-51099528,1,AI Is Making Everything Sound the Same,https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/,thereader.mitpress.mit.edu,66,32,,2026-12-29T05:47:47
-51097445,2,Removing a fraud prevention test from Claude,https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude,support.claude.com,410,280,,2026-12-29T01:18:53
-51099356,3,rm -rf /usr (2011),https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123,github.com,46,6,,2026-12-29T05:28:12
-51097527,4,OpenRouter for Uncensored Models,https://openuncensored.com,openuncensored.com,146,69,,2026-12-29T01:30:04
-51090336,5,Claymation with Three.js,https://github.com/fournarin/claymation,github.com,786,134,,2026-12-28T16:52:49
-51097400,6,Humane,https://www.yanirnulman.com/humane,yanirnulman.com,165,69,,2026-12-29T01:13:50
-51093131,7,The Mind of a DeepSeek Engineer,https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer,fredgao.com,492,248,,2026-12-28T19:51:59
-51092981,8,What will enter the public domain in 2027?,https://publicdomainreview.org/features/entering-the-public-domain/2027/,publicdomainreview.org,413,121,,2026-12-28T19:39:32
-51071582,9,NetBSD: The operating system that refuses to retire,https://yespress.io/netbsd,yespress.io,56,20,,2026-12-27T08:02:30
-51090466,10,Major breach of Ansible's official registry,https://lava.security/blog/ansible-galaxy-compromise,lava.security,534,138,,2026-12-28T17:00:54
-51095312,11,"The recovery of the Morris Worm's original source code, after 38 years",https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm,stratosphereips.org,189,39,,2026-12-28T22:13:22
-51093837,12,Time to DeClaude,https://de-claude.net/,de-claude.net,1577,347,,2026-12-28T20:36:07
-51079151,13,Show HN: gpucc – A C compiler that runs on the GPU,https://github.com/kklemon/gpucc,github.com,8,1,,2026-12-27T22:56:12
-51093851,14,Check if Claude Desktop's hidden device check ran on your computer,https://github.com/LayoutXML/Umber-Finch-check,github.com,894,308,,2026-12-28T20:36:56
-51098063,15,DeFormer: Latent-Based Music Source Separation Beyond Four Stems,https://facebookresearch.github.io/DeFormer/,facebookresearch.github.io,31,6,,2026-12-29T02:34:20
-51098599,16,Gratitude in the Time of Private Equity,https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/,zeldman.com,42,7,,2026-12-29T03:48:08
-51093501,17,Linux man-pages are no longer maintained due to lack of funding,https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/,lwn.net,742,355,,2026-12-28T20:16:25
-51092939,18,Mosquito biting preferences at a large music festival,https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875,journals.plos.org,172,97,,2026-12-28T19:36:56
-51096845,19,Inference Cooperative,https://inference.coop/,inference.coop,70,11,,2026-12-29T00:18:46
-51069475,20,Lockfree Programming: A Mental Model,https://xorvoid.com/lockfree_programming_a_mental_model.html,xorvoid.com,118,21,,2026-12-27T02:22:32
-51084377,21,Milk and Cookies: An Abstract Algebra,https://xorvoid.com/milk_and_cookies.html,xorvoid.com,12,0,,2026-12-28T09:13:51
-51078317,22,DOS64SMP – x86-64 DOS Extender,https://github.com/TheWhiteAmbit/dos64smp,github.com,51,1,,2026-12-27T21:19:58
-51089265,23,QBasically,https://www.qbasically.com/,qbasically.com,252,99,,2026-12-28T15:40:59
-51096046,24,Progress in the slow removal of high memory,https://lwn.net/Articles/1111617/,lwn.net,58,7,,2026-12-28T23:09:32
-51098769,25,"Every ""rogue AI"" incident was prompted to go rogue",https://emeraldbook.org/news/dec-2526-2/,emeraldbook.org,247,132,,2026-12-29T04:13:21
-51093092,26,Old cRPGs on a Cheap Plastic Handheld,https://max.engineer/miyoo-flip-crpgs,max.engineer,119,38,,2026-12-28T19:48:43
-51067945,27,Swipterm: Boot unmodified ARM64 Linux kernels on iOS,https://github.com/swipt-automation/Swipterm,github.com,16,5,,2026-12-26T23:11:07
-51094636,28,"Show HN: Stem Fission, a new music source separation model",https://github.com/facebookresearch/stem-fission,github.com,103,30,,2026-12-28T21:28:47
-51083354,29,US launches airstrikes on Cuba,https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1,apnews.com,1006,2146,,2026-12-28T07:39:31
-51097345,30,Springer Nature websites offline for days after cyberattack,https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack,science.org,79,43,,2026-12-29T01:05:50
-51093845,31,Beyond the Git bottleneck: scaling Git on any server,https://www.source.dev/journal/beyond-the-git-bottleneck,source.dev,72,16,,2026-12-28T20:36:38
-51097384,32,The future of electronics is European: A sovereign factory in Hamburg [video],https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg,media.ccc.de,61,36,,2026-12-29T01:12:08
-51093899,33,Fraude – Anthropic Wall of Shame,https://edison-land.github.io/fraude/?lang=en,edison-land.github.io,481,93,,2026-12-28T20:39:57
-51086720,34,FastAPI now supports MCP (powered by FastMCP),https://fastapi.tiangolo.com/tutorial/mcp/,fastapi.tiangolo.com,206,45,,2026-12-28T12:43:26
-51087429,35,OpenSSH 10.7,https://www.openssh.org/releasenotes.html,openssh.org,550,150,,2026-12-28T13:41:43
-51098444,36,A rare look inside the shuttered San Francisco Centre mall,https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/,mrericsir.com,61,50,,2026-12-29T03:28:32
-51083908,37,Playing chess with Astra and Fable,https://alexandershov.github.io/playing-chess-with-astra-and-fable/,alexandershov.github.io,186,97,,2026-12-28T08:31:20
-51098273,38,Using Merkle trees as a final line of defense (and a challenge),https://blog.magnolia-ca.eu/signer/,blog.magnolia-ca.eu,7,0,,2026-12-29T03:01:36
-51093827,39,Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises,https://yacht-simulator.up.railway.app,yacht-simulator.up.railway.app,64,14,,2026-12-28T20:35:37
-51084462,40,NetHack 5.0.1,https://www.nethack.org/common/index.html,nethack.org,232,67,,2026-12-28T09:21:31
-51098489,41,What We Do for a Living,https://blog.andrewyang.com/p/what-we-do-for-a-living,blog.andrewyang.com,9,1,,2026-12-29T03:34:18
-51073191,42,Fingerprinting the Encoder – Part II,https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/,hendrvx.bearblog.dev,15,0,,2026-12-27T12:39:33
-51065739,43,Biology won't fall to AI the way math did,https://bartkolendowski.com/writing/biology-is-not-math.html,bartkolendowski.com,140,227,,2026-12-26T19:49:28
-51081074,44,Writing Leads to Thinking,https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/,historians.org,830,190,,2026-12-28T02:59:06
-51095170,45,Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video],https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer,media.ccc.de,27,0,,2026-12-28T22:04:21
-51075712,46,JSON Huang: an algorithm for parsing JSON on GPUs,http://chunkofcoal.com/posts/gpu-json/,chunkofcoal.com,658,111,,2026-12-27T16:51:00
-51096341,47,Gitea 29.0.0,https://blog.gitea.com/release-of-29.0.0/,blog.gitea.com,19,1,,2026-12-28T23:31:59
-51084032,48,Joining Thinking Machines,https://www.andyrdt.com/posts/joining-thinking-machines,andyrdt.com,195,79,,2026-12-28T08:42:48
-51036649,49,A new A.I. find in a 1968 photo from space: The flash of a nuclear test,https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html,nytimes.com,293,100,,2026-12-24T12:23:51
-51096430,50,American companies must protect 'open-weight' AI from regulatory capture,https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/,fortune.com,68,2,,2026-12-28T23:38:45
-51055323,51,Show HN: Outfit – Portable Ruby for Computers and Smartphones,https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/,kerrick.blog,53,14,,2026-12-25T23:54:59
-51090522,52,File descriptors with strings attached,https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/,lwn.net,64,12,,2026-12-28T17:03:47
-51093486,53,OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI,https://github.com/Aligned-Institute/owasp-llm-procurement-checklist,github.com,35,1,,2026-12-28T20:15:36
-51086611,54,Anthropic is stealing researchers' work and banning their accounts?,https://twitter.com/centendwiz/status/2137249654743941211,twitter.com,1965,567,,2026-12-28T12:36:17
-51093184,55,"Tell HN: Read more ""noob"" stories and comments",https://news.ycombinator.com/item?id=51093184,news.ycombinator.com (Ask/Show HN),84,26,,2026-12-28T19:55:10
-51099141,56,Anthropic under fire for hoovering up metadata on Claude users,https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502,theregister.com,19,0,,2026-12-29T05:03:20
-51074546,57,"Pulling up the ladder, locking down the future",https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/,joshstrange.com,1651,696,,2026-12-27T15:02:38
-51086990,58,A SpaceX Odyssey: Hacking the Starlink User Terminal,https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/,events.ccc.de,309,95,,2026-12-28T13:07:00
-51098591,59,Texas Asks Israel to Buy Its Bonds Back,https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203,comptroller.texas.gov,22,7,,2026-12-29T03:47:09
-51090253,60,Geoffrey Hinton wants open weights banned,https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban,thenextweb.com,294,374,,2026-12-28T16:47:41
+51104011,1,Unauthorized exfiltration from a testing environment,https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/,blog.google,1199,627,,2026-12-29T14:16:35
+51106419,2,"Europe's Electricity, Live",https://380kv.eu/,380kv.eu,327,116,,2026-12-29T16:56:17
+51108402,3,SBCL 2.7.0 Released,https://sbcl.org/news.html#2.7.0,sbcl.org,45,6,,2026-12-29T19:14:39
+51105330,4,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",https://github.com/simeronAI/marlin,github.com,314,85,,2026-12-29T15:45:09
+51102198,5,Sony updates PlayStation privacy policy with AI rules users can't opt out of,https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html,notebookcheck.net,620,351,,2026-12-29T11:37:46
+51106023,6,Building language models from scratch [video],https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch,media.ccc.de,154,14,,2026-12-29T16:30:26
+51107845,7,"Anthropic: The Terrible, Horrible, No Good, Bad Company",https://osano.ai/words/anthropic-is-evil,osano.ai,237,103,,2026-12-29T18:35:08
+51107070,8,The First Collisions for MD5 + SHA-1 and MD5 + SHA-0,https://github.com/kpdyer/dualcoll,github.com,72,9,,2026-12-29T17:38:47
+51108037,9,Discovery of radio emission from the exoplanet β Pictoris b,https://arxiv.org/abs/2609.16720,arxiv.org,24,7,,2026-12-29T18:48:53
+51104266,10,"Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",https://kantiai.com/,kantiai.com,181,69,,2026-12-29T14:34:56
+51102377,11,Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis,https://github.com/constantterm/gln,github.com,231,158,,2026-12-29T11:58:22
+51104148,12,I'm starting to feel like I need a lawyer present when talking to Claude,https://twitter.com/dennisivy11/status/2137618379943084101,twitter.com,749,323,,2026-12-29T14:26:54
+51101836,13,Times the US military tried to shoot down the planet Venus,https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html,news.txst.edu,286,60,,2026-12-29T10:54:19
+51108394,14,"We have forgotten that privacy is a means, not a goal [video]",https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal,media.ccc.de,10,4,,2026-12-29T19:14:09
+51105800,15,F/OSS Comics #18: The Birth of 386BSD,https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/,fosscomics.com,53,8,,2026-12-29T16:15:51
+51063549,16,Taming Reward Seeking in Inkling 2 Small and Mini,https://thinkingmachines.ai/blog/taming-reward-seeking/,thinkingmachines.ai,146,22,,2026-12-26T17:03:18
+51106096,17,"Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/,blog.github.com,31,0,,2026-12-29T16:35:56
+51069843,18,PocketNT: Run Windows on ARM64 programs natively on Android,https://github.com/everettjf/PocketNT,github.com,60,15,,2026-12-27T03:17:23
+51107861,19,The great de-skilling of tech workers,https://johncodes.com/archive/2026/12-29-im-angry/,johncodes.com,79,82,,2026-12-29T18:35:58
+51101985,20,Anthropic removes Claude feature that silently scanned your devices,https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner,theverge.com,566,222,,2026-12-29T11:12:53
+51107919,21,Cybersecurity's Holiday from Hell,https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout,groundlevel-ai.com,6,0,,2026-12-29T18:40:17
+51106320,22,TSMC is looking to raise prices by 5% to 10% next year,https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/,neowin.net,79,23,,2026-12-29T16:49:53
+51104263,23,1700 rave tapes uploaded to the Internet Archive,https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html,boingboing.net,186,59,,2026-12-29T14:34:50
+51086379,24,Counting large numbers of events in small floating point registers,https://dotat.at/@/2026-12-02-approx-count.html,dotat.at,24,2,,2026-12-28T12:20:17
+51104907,25,"What is ""Glistening Summit""? Evidence of more fingerprinting inside Claude",https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/,reddit.com,153,22,,2026-12-29T15:18:47
+51087680,26,Building a C++ Build System with C++ Modules Support,https://ozgurakkurt.com/blog/cpp-build-system/,ozgurakkurt.com,12,7,,2026-12-28T13:58:56
+51104927,27,"Be careful, you cannot trust vibe coded projects even if they are open source",https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html,unixdigest.com,219,158,,2026-12-29T15:20:13
+51046697,28,ReBIOS: Get legacy BIOS back on UEFI-only systems,https://github.com/ReBIOS-Project/ReBIOS,github.com,105,53,,2026-12-25T06:22:06
+51072595,29,Human Clock,https://humanclock.com/,humanclock.com,21,2,,2026-12-27T11:03:37
+51106490,30,Niri window manager v26.12 released,https://github.com/niri-wm/niri/releases/tag/v26.12,github.com,15,2,,2026-12-29T17:01:06
+51097445,31,Removing a fraud prevention test from Claude,https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude,support.claude.com,1066,740,,2026-12-29T01:18:53
+51098599,32,Gratitude in the Time of Private Equity,https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/,zeldman.com,215,109,,2026-12-29T03:48:08
+51108219,33,Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag,https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability,darklight1.substack.com,42,11,,2026-12-29T19:02:16
+51085018,34,"Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",https://iamtechartist.com/medical-imaging/,iamtechartist.com,124,52,,2026-12-28T10:18:12
+51097400,35,Humane,https://www.yanirnulman.com/humane,yanirnulman.com,332,123,,2026-12-29T01:13:50
+51108600,36,Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading,https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading,npr.org,8,0,,2026-12-29T19:30:05
+51097527,37,OpenRouter for Uncensored Models,https://openuncensored.com,openuncensored.com,673,225,,2026-12-29T01:30:04
+51087520,38,ESPC386: An ESP32-Powered PC Emulator,https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/,unixism.net,83,18,,2026-12-28T13:47:54
+51071582,39,NetBSD: The operating system that refuses to retire,https://yespress.io/netbsd,yespress.io,160,96,,2026-12-27T08:02:30
+51104917,40,Caladan: Multimodal 3D World Generation,https://princeton-computational-imaging.github.io/caladan/,princeton-computational-imaging.github.io,9,0,,2026-12-29T15:19:48
+51099304,41,32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta,https://github.com/JacksonDam/32Silicon,github.com,91,27,,2026-12-29T05:21:30
+51064980,42,Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%,https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/,nypost.com,82,113,,2026-12-26T18:51:14
+51105698,43,Anthropic ignores training opt-out if your account is flagged for safety review,https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy,web.archive.org,69,14,,2026-12-29T16:08:33
+51093131,44,The Mind of a DeepSeek Engineer,https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer,fredgao.com,855,407,,2026-12-28T19:51:59
+51069475,45,Lockfree Programming: A Mental Model,https://xorvoid.com/lockfree_programming_a_mental_model.html,xorvoid.com,212,71,,2026-12-27T02:22:32
+51108236,46,"18,000 cases of children attacking parents recorded in England last year",https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england,theguardian.com,7,2,,2026-12-29T19:03:12
+51101800,47,Anthropic has lost the plot,https://garymarcus.substack.com/p/anthropic-has-lost-the-plot,garymarcus.substack.com,164,41,,2026-12-29T10:49:54
+51086682,48,Sinclair's Mysterious Japanese Laptop,https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop,nemanjatrifunovic.substack.com,64,14,,2026-12-28T12:41:24
+51084377,49,Milk and Cookies: An Abstract Algebra,https://xorvoid.com/milk_and_cookies.html,xorvoid.com,71,5,,2026-12-28T09:13:51
+51090336,50,Claymation with Three.js,https://github.com/fournarin/claymation,github.com,944,156,,2026-12-28T16:52:49
+51108805,51,Pointing and Calling,https://en.wikipedia.org/wiki/Pointing_and_calling,en.wikipedia.org,4,0,,2026-12-29T19:43:38
+51092981,52,What will enter the public domain in 2027?,https://publicdomainreview.org/features/entering-the-public-domain/2027/,publicdomainreview.org,582,227,,2026-12-28T19:39:32
+51095312,53,"The recovery of the Morris Worm's original source code, after 38 years",https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm,stratosphereips.org,371,77,,2026-12-28T22:13:22
+51092939,54,Mosquito biting preferences at a large music festival,https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875,journals.plos.org,239,152,,2026-12-28T19:36:56
+51106088,55,Why Was Claude Counting Keystrokes? [video],https://www.youtube.com/watch?v=X0w_iz7OM_o,youtube.com,19,1,,2026-12-29T16:34:59
+51096845,56,Inference Cooperative,https://inference.coop/,inference.coop,124,20,,2026-12-29T00:18:46
+51090466,57,Major breach of Ansible's official registry,https://lava.security/blog/ansible-galaxy-compromise,lava.security,642,186,,2026-12-28T17:00:54
+51098063,58,DeFormer: Latent-Based Music Source Separation Beyond Four Stems,https://facebookresearch.github.io/DeFormer/,facebookresearch.github.io,74,25,,2026-12-29T02:34:20
+51063393,59,Orbit verticality and size as predictors of vertical pupils in nocturnal mammals,https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of,royalsocietypublishing.org,10,2,,2026-12-26T16:52:27
+51094636,60,"Show HN: Stem Fission, a new music source separation model",https://github.com/facebookresearch/stem-fission,github.com,148,42,,2026-12-28T21:28:47
