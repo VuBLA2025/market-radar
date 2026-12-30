@@ -1,61 +1,61 @@
 id,rank,title,url,domain,points,comments,author,posted_at
-51104011,1,Unauthorized exfiltration from a testing environment,https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/,blog.google,1199,627,,2026-12-29T14:16:35
-51106419,2,"Europe's Electricity, Live",https://380kv.eu/,380kv.eu,327,116,,2026-12-29T16:56:17
-51108402,3,SBCL 2.7.0 Released,https://sbcl.org/news.html#2.7.0,sbcl.org,45,6,,2026-12-29T19:14:39
-51105330,4,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",https://github.com/simeronAI/marlin,github.com,314,85,,2026-12-29T15:45:09
-51102198,5,Sony updates PlayStation privacy policy with AI rules users can't opt out of,https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html,notebookcheck.net,620,351,,2026-12-29T11:37:46
-51106023,6,Building language models from scratch [video],https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch,media.ccc.de,154,14,,2026-12-29T16:30:26
-51107845,7,"Anthropic: The Terrible, Horrible, No Good, Bad Company",https://osano.ai/words/anthropic-is-evil,osano.ai,237,103,,2026-12-29T18:35:08
-51107070,8,The First Collisions for MD5 + SHA-1 and MD5 + SHA-0,https://github.com/kpdyer/dualcoll,github.com,72,9,,2026-12-29T17:38:47
-51108037,9,Discovery of radio emission from the exoplanet β Pictoris b,https://arxiv.org/abs/2609.16720,arxiv.org,24,7,,2026-12-29T18:48:53
-51104266,10,"Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",https://kantiai.com/,kantiai.com,181,69,,2026-12-29T14:34:56
-51102377,11,Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis,https://github.com/constantterm/gln,github.com,231,158,,2026-12-29T11:58:22
-51104148,12,I'm starting to feel like I need a lawyer present when talking to Claude,https://twitter.com/dennisivy11/status/2137618379943084101,twitter.com,749,323,,2026-12-29T14:26:54
-51101836,13,Times the US military tried to shoot down the planet Venus,https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html,news.txst.edu,286,60,,2026-12-29T10:54:19
-51108394,14,"We have forgotten that privacy is a means, not a goal [video]",https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal,media.ccc.de,10,4,,2026-12-29T19:14:09
-51105800,15,F/OSS Comics #18: The Birth of 386BSD,https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/,fosscomics.com,53,8,,2026-12-29T16:15:51
-51063549,16,Taming Reward Seeking in Inkling 2 Small and Mini,https://thinkingmachines.ai/blog/taming-reward-seeking/,thinkingmachines.ai,146,22,,2026-12-26T17:03:18
-51106096,17,"Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/,blog.github.com,31,0,,2026-12-29T16:35:56
-51069843,18,PocketNT: Run Windows on ARM64 programs natively on Android,https://github.com/everettjf/PocketNT,github.com,60,15,,2026-12-27T03:17:23
-51107861,19,The great de-skilling of tech workers,https://johncodes.com/archive/2026/12-29-im-angry/,johncodes.com,79,82,,2026-12-29T18:35:58
-51101985,20,Anthropic removes Claude feature that silently scanned your devices,https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner,theverge.com,566,222,,2026-12-29T11:12:53
-51107919,21,Cybersecurity's Holiday from Hell,https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout,groundlevel-ai.com,6,0,,2026-12-29T18:40:17
-51106320,22,TSMC is looking to raise prices by 5% to 10% next year,https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/,neowin.net,79,23,,2026-12-29T16:49:53
-51104263,23,1700 rave tapes uploaded to the Internet Archive,https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html,boingboing.net,186,59,,2026-12-29T14:34:50
-51086379,24,Counting large numbers of events in small floating point registers,https://dotat.at/@/2026-12-02-approx-count.html,dotat.at,24,2,,2026-12-28T12:20:17
-51104907,25,"What is ""Glistening Summit""? Evidence of more fingerprinting inside Claude",https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/,reddit.com,153,22,,2026-12-29T15:18:47
-51087680,26,Building a C++ Build System with C++ Modules Support,https://ozgurakkurt.com/blog/cpp-build-system/,ozgurakkurt.com,12,7,,2026-12-28T13:58:56
-51104927,27,"Be careful, you cannot trust vibe coded projects even if they are open source",https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html,unixdigest.com,219,158,,2026-12-29T15:20:13
-51046697,28,ReBIOS: Get legacy BIOS back on UEFI-only systems,https://github.com/ReBIOS-Project/ReBIOS,github.com,105,53,,2026-12-25T06:22:06
-51072595,29,Human Clock,https://humanclock.com/,humanclock.com,21,2,,2026-12-27T11:03:37
-51106490,30,Niri window manager v26.12 released,https://github.com/niri-wm/niri/releases/tag/v26.12,github.com,15,2,,2026-12-29T17:01:06
-51097445,31,Removing a fraud prevention test from Claude,https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude,support.claude.com,1066,740,,2026-12-29T01:18:53
-51098599,32,Gratitude in the Time of Private Equity,https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/,zeldman.com,215,109,,2026-12-29T03:48:08
-51108219,33,Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag,https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability,darklight1.substack.com,42,11,,2026-12-29T19:02:16
-51085018,34,"Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",https://iamtechartist.com/medical-imaging/,iamtechartist.com,124,52,,2026-12-28T10:18:12
-51097400,35,Humane,https://www.yanirnulman.com/humane,yanirnulman.com,332,123,,2026-12-29T01:13:50
-51108600,36,Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading,https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading,npr.org,8,0,,2026-12-29T19:30:05
-51097527,37,OpenRouter for Uncensored Models,https://openuncensored.com,openuncensored.com,673,225,,2026-12-29T01:30:04
-51087520,38,ESPC386: An ESP32-Powered PC Emulator,https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/,unixism.net,83,18,,2026-12-28T13:47:54
-51071582,39,NetBSD: The operating system that refuses to retire,https://yespress.io/netbsd,yespress.io,160,96,,2026-12-27T08:02:30
-51104917,40,Caladan: Multimodal 3D World Generation,https://princeton-computational-imaging.github.io/caladan/,princeton-computational-imaging.github.io,9,0,,2026-12-29T15:19:48
-51099304,41,32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta,https://github.com/JacksonDam/32Silicon,github.com,91,27,,2026-12-29T05:21:30
-51064980,42,Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%,https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/,nypost.com,82,113,,2026-12-26T18:51:14
-51105698,43,Anthropic ignores training opt-out if your account is flagged for safety review,https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy,web.archive.org,69,14,,2026-12-29T16:08:33
-51093131,44,The Mind of a DeepSeek Engineer,https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer,fredgao.com,855,407,,2026-12-28T19:51:59
-51069475,45,Lockfree Programming: A Mental Model,https://xorvoid.com/lockfree_programming_a_mental_model.html,xorvoid.com,212,71,,2026-12-27T02:22:32
-51108236,46,"18,000 cases of children attacking parents recorded in England last year",https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england,theguardian.com,7,2,,2026-12-29T19:03:12
-51101800,47,Anthropic has lost the plot,https://garymarcus.substack.com/p/anthropic-has-lost-the-plot,garymarcus.substack.com,164,41,,2026-12-29T10:49:54
-51086682,48,Sinclair's Mysterious Japanese Laptop,https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop,nemanjatrifunovic.substack.com,64,14,,2026-12-28T12:41:24
-51084377,49,Milk and Cookies: An Abstract Algebra,https://xorvoid.com/milk_and_cookies.html,xorvoid.com,71,5,,2026-12-28T09:13:51
-51090336,50,Claymation with Three.js,https://github.com/fournarin/claymation,github.com,944,156,,2026-12-28T16:52:49
-51108805,51,Pointing and Calling,https://en.wikipedia.org/wiki/Pointing_and_calling,en.wikipedia.org,4,0,,2026-12-29T19:43:38
-51092981,52,What will enter the public domain in 2027?,https://publicdomainreview.org/features/entering-the-public-domain/2027/,publicdomainreview.org,582,227,,2026-12-28T19:39:32
-51095312,53,"The recovery of the Morris Worm's original source code, after 38 years",https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm,stratosphereips.org,371,77,,2026-12-28T22:13:22
-51092939,54,Mosquito biting preferences at a large music festival,https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875,journals.plos.org,239,152,,2026-12-28T19:36:56
-51106088,55,Why Was Claude Counting Keystrokes? [video],https://www.youtube.com/watch?v=X0w_iz7OM_o,youtube.com,19,1,,2026-12-29T16:34:59
-51096845,56,Inference Cooperative,https://inference.coop/,inference.coop,124,20,,2026-12-29T00:18:46
-51090466,57,Major breach of Ansible's official registry,https://lava.security/blog/ansible-galaxy-compromise,lava.security,642,186,,2026-12-28T17:00:54
-51098063,58,DeFormer: Latent-Based Music Source Separation Beyond Four Stems,https://facebookresearch.github.io/DeFormer/,facebookresearch.github.io,74,25,,2026-12-29T02:34:20
-51063393,59,Orbit verticality and size as predictors of vertical pupils in nocturnal mammals,https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of,royalsocietypublishing.org,10,2,,2026-12-26T16:52:27
-51094636,60,"Show HN: Stem Fission, a new music source separation model",https://github.com/facebookresearch/stem-fission,github.com,148,42,,2026-12-28T21:28:47
+51109070,1,A 26-year-old glibc bug that gives you root without a password,https://wakefield.co/research/glibc-local-privilege-escalation,wakefield.co,978,402,,2026-12-29T20:01:30
+51114179,2,France's National Assembly website defaced,https://www.assemblee-nationale.fr/,assemblee-nationale.fr,96,18,,2026-12-30T04:01:11
+51109767,3,Ask HN: Best short but information dense books?,https://news.ycombinator.com/item?id=51109767,news.ycombinator.com (Ask/Show HN),479,343,,2026-12-29T20:50:58
+51111927,4,Happy 17th Birthday to Krebsonsecurity.com,https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/,krebsonsecurity.com,235,22,,2026-12-29T23:33:38
+51106419,5,"Europe's Electricity, Live",https://380kv.eu/,380kv.eu,663,275,,2026-12-29T16:56:17
+51106581,6,Japan engineer behind QR code drew inspiration from Go board games with father,https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c,mainichi.jp,264,33,,2026-12-29T17:06:32
+51105149,7,The next wave of software innovation will come from removing layers,https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers,serce.me,216,113,,2026-12-29T15:33:56
+51114459,8,Claude Opus 5.6 silently sabotaged project over its own ethical judgments,https://twitter.com/GeorgeLubaretsi/status/2138044288638337072,twitter.com,130,49,,2026-12-30T04:39:27
+51109304,9,ConfusedTCP: Linux remote kernel memory corruption on default configuration,https://www.openwall.com/lists/oss-security/2026/12/29/9,openwall.com,215,35,,2026-12-29T20:17:47
+51104011,10,Unauthorized exfiltration from a testing environment,https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/,blog.google,1627,818,,2026-12-29T14:16:35
+51098506,11,A £6 radar motion sensor that detects people through a closed door,https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/,shkspr.mobi,127,23,,2026-12-29T03:36:59
+51110905,12,Why is everyone making the same game?,https://hkattelu.com/blog/why-is-everyone-making-the-same-game/,hkattelu.com,462,327,,2026-12-29T22:09:08
+51108394,13,"We have forgotten that privacy is a means, not a goal [video]",https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal,media.ccc.de,193,100,,2026-12-29T19:14:09
+51091116,14,The Usefulness of Useless Knowledge,https://www.ias.edu/ideas/usefulness-useless-knowledge,ias.edu,6,1,,2026-12-28T17:44:53
+51105330,15,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",https://github.com/simeronAI/marlin,github.com,497,126,,2026-12-29T15:45:09
+51110347,16,String operations are evil,https://boppreh.com/strings,boppreh.com,140,69,,2026-12-29T21:29:12
+51104864,17,"Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",https://john-leitch.github.io/win31.html,john-leitch.github.io,144,73,,2026-12-29T15:16:26
+51094394,18,1700 rave tapes from 1988-1995 uploaded to Internet Archive,https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to,reddit.com,81,144,,2026-12-28T21:12:02
+51106023,19,"Small, quirky, needy: building language models from scratch [video]",https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch,media.ccc.de,258,32,,2026-12-29T16:30:26
+51108351,20,"Troomi: “Military-grade security” for kids, zero-grade security in practice",https://pentester.ca/blog/troomi,pentester.ca,160,57,,2026-12-29T19:11:52
+51106701,21,TexFont: A font that typesets LaTeX,https://theblazehen.github.io/texfont/,theblazehen.github.io,95,13,,2026-12-29T17:13:12
+51099688,22,An image diffusion model inside a font,https://glyphs.maxbridgland.com/,glyphs.maxbridgland.com,19,3,,2026-12-29T06:07:01
+51103200,23,Building a Statically Typed Shell,https://crowdhailer.me/2026-12-29/statically-typed-shell/,crowdhailer.me,54,12,,2026-12-29T13:15:33
+51109261,24,5.4M Solar Panels,https://tech.marksblogg.com/american-solar-farms-v3.html,tech.marksblogg.com,103,49,,2026-12-29T20:13:52
+51102137,25,Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX,https://github.com/colombo-77/trapman,github.com,95,12,,2026-12-29T11:30:35
+51100388,26,Building a joyful and extensive font-testing machine,https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/,lucassifoni.info,41,3,,2026-12-29T07:39:35
+51112813,27,ChatGPT is not your friend,http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html,schwitzsplinters.blogspot.com,166,180,,2026-12-30T01:09:28
+51113632,28,AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months,https://soullessmusic.com/articles/biggest-ai-artists-december-2026,soullessmusic.com,72,75,,2026-12-30T02:47:06
+51099258,29,EWM – Emacs Wayland Manager,https://codeberg.org/ezemtsov/ewm,codeberg.org,158,17,,2026-12-29T05:16:12
+51099219,30,"Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",https://melb.now/,melb.now,110,46,,2026-12-29T05:12:17
+51074882,31,Hash Algorithm Collision Vulnerabilities on Real-World Files,https://altchan.org/hh/71,altchan.org,7,3,,2026-12-27T15:34:57
+51102346,32,Terry A. Davis,https://en.wikipedia.org/wiki/Terry_A._Davis,en.wikipedia.org,182,71,,2026-12-29T11:56:16
+51101836,33,Times the US military tried to shoot down the planet Venus,https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html,news.txst.edu,332,72,,2026-12-29T10:54:19
+51098444,34,A rare look inside the shuttered San Francisco Centre mall,https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/,mrericsir.com,108,98,,2026-12-29T03:28:32
+51109285,35,How Postgres Gets Developed,https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/,snowflake.com,55,13,,2026-12-29T20:16:18
+51112272,36,Oooops they did it again,https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6,streaming.media.ccc.de,36,9,,2026-12-30T00:04:58
+51085018,37,"Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",https://iamtechartist.com/medical-imaging/,iamtechartist.com,142,57,,2026-12-28T10:18:12
+51079151,38,Show HN: gpucc – An experimental fully GPU-based C compiler,https://github.com/kklemon/gpucc,github.com,120,64,,2026-12-27T22:56:12
+51046697,39,ReBIOS: Get legacy BIOS back on UEFI-only systems,https://github.com/ReBIOS-Project/ReBIOS,github.com,119,73,,2026-12-25T06:22:06
+51098273,40,Using Merkle trees as a final line of defense and a challenge,https://blog.magnolia-ca.eu/signer/,blog.magnolia-ca.eu,89,5,,2026-12-29T03:01:36
+51107070,41,The First Collisions for MD5 + SHA-1 and MD5 + SHA-0,https://github.com/kpdyer/dualcoll,github.com,149,20,,2026-12-29T17:38:47
+51098743,42,Scientists turned fish cells into lasers,https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/,arstechnica.com,33,4,,2026-12-29T04:10:38
+51114779,43,Anthropic removes hidden Claude Desktop system scanner after backlash,https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/,bleepingcomputer.com,14,3,,2026-12-30T05:23:10
+51104148,44,I'm starting to feel like I need a lawyer present when talking to Claude,https://twitter.com/dennisivy11/status/2137618379943084101,twitter.com,933,413,,2026-12-29T14:26:54
+51113674,45,X sends cease and desist to open-source project XActions,https://github.com/nirholas/XActions,github.com,8,1,,2026-12-30T02:53:44
+51108037,46,Discovery of auroral radio emission from the exoplanet β Pictoris b,https://arxiv.org/abs/2609.16720,arxiv.org,69,19,,2026-12-29T18:48:53
+51113247,47,Show HN: VG – A heterogeneous parallel language for CPUs and GPUs,https://github.com/Kaiyao-Ge/vg-api,github.com,10,0,,2026-12-30T02:00:08
+51102377,48,Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis,https://github.com/constantterm/gln,github.com,315,211,,2026-12-29T11:58:22
+51107022,49,Google pranksters trick tourists into visiting 'puddle' in Manchester,https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester,theguardian.com,55,13,,2026-12-29T17:35:56
+51092736,50,Improving Andrew Kensler's Permute(),https://github.com/camel-cdr/cauldron/blob/main/tools/random/permute/README.md,github.com,9,1,,2026-12-28T19:22:05
+51102198,51,Sony updates PlayStation privacy policy with AI rules users can't opt out of,https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html,notebookcheck.net,704,406,,2026-12-29T11:37:46
+51094921,52,NTP Pool: Overserved and underserved countries,https://news.ntppool.org/2026/12/country-capacity/,news.ntppool.org,49,8,,2026-12-28T21:47:36
+51063549,53,Taming Reward Seeking in Inkling 2 Small and Mini,https://thinkingmachines.ai/blog/taming-reward-seeking/,thinkingmachines.ai,168,24,,2026-12-26T17:03:18
+51114320,54,Show HN: RepoQuest – Explore any GitHub repo as a pixel-art adventure,https://metraflaxtech-png.github.io/repoquest/,metraflaxtech-png.github.io,3,0,,2026-12-30T04:22:06
+51107845,55,Why Anthropic is a bad company,https://osano.ai/words/anthropic-is-evil,osano.ai,681,308,,2026-12-29T18:35:08
+51095675,56,REMspace founder Michael Raduga's experiments with lucid dreaming,https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/,missionlocal.org,34,16,,2026-12-28T22:40:34
+51104266,57,"Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",https://kantiai.com/,kantiai.com,217,79,,2026-12-29T14:34:56
+51104172,58,"Ask HN: With cheap cracked LLMs – will jailbreaking ""freemium"" services bloom?",https://news.ycombinator.com/item?id=51104172,news.ycombinator.com (Ask/Show HN),74,63,,2026-12-29T14:28:09
+51104907,59,"What is ""Glistening Summit""? Evidence of more fingerprinting inside Claude?",https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/,reddit.com,202,27,,2026-12-29T15:18:47
+51102087,60,The only way that math will survive is by becoming an experimental science,https://sites.math.rutgers.edu/~zeilberg/Opinion199.html,sites.math.rutgers.edu,35,36,,2026-12-29T11:25:41
