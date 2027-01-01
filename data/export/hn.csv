@@ -1,61 +1,61 @@
 id,rank,title,url,domain,points,comments,author,posted_at
-51137492,1,The Last Shelf – A Project to Decentralize Anna's Archive,https://thelastshelf.org/,thelastshelf.org,271,49,,2026-12-31T19:19:02
-51136885,2,River-1-Base: 2.66T-parameter open-weight model,https://river.ai/river-1-base,river.ai,781,187,,2026-12-31T18:35:42
-51139122,3,Squid reveal a different evolutionary route to complex nervous systems,https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/,scitechdaily.com,56,1,,2026-12-31T21:37:17
-51136895,4,Bliss lies on the other side of boredom,https://www.henrikkarlsson.xyz/p/boredom,henrikkarlsson.xyz,64,4,,2026-12-31T18:36:08
-51134890,5,Claude Sift Beacon Evidence,https://github.com/DavidBellamy/claude-sift-beacon-evidence,github.com,824,601,,2026-12-31T16:22:24
-51142878,6,The Joy of Kintsugi,https://www.autodidacts.io/the-joy-of-kintsugi/,autodidacts.io,43,8,,2027-01-01T04:28:53
-51133319,7,Brain scans show children with ADHD fall into 2 opposite neurological profiles,https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles,sciencealert.com,65,26,,2026-12-31T14:36:05
-51137210,8,Optimus Gen 3 plays soccer [video],https://www.youtube.com/watch?v=QdqXwaX1sqg,youtube.com,80,60,,2026-12-31T19:00:02
-51114427,9,"Another jaguar spotted in Arizona, raising hope for species in US",https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91,apnews.com,21,0,,2026-12-30T04:35:53
-51143447,10,Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube,https://henrygetz.github.io/PhotoBomb3D/,henrygetz.github.io,13,1,,2027-01-01T06:00:27
-51124141,11,TinyGo on a Macintosh Plus,https://dave.cheney.net/tinygo-m68k/,dave.cheney.net,24,3,,2026-12-30T20:44:14
-51139625,12,Open Problems in History,https://historyproblems.com/about,historyproblems.com,149,44,,2026-12-31T22:28:34
-51139671,13,Tell HN: Opus 5.5 is aggressively checking licenses,https://news.ycombinator.com/item?id=51139671,news.ycombinator.com (Ask/Show HN),477,348,,2026-12-31T22:33:02
-51138528,14,Grok 5,https://spacexsi.com/news/grok-5,spacexsi.com,901,642,,2026-12-31T20:43:39
-51130173,15,When Dennis Hopper learned his father faked his death to spy in WWII,https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/,faroutmagazine.co.uk,33,0,,2026-12-31T08:51:18
-51141224,16,Keeping SSH keys off my laptop,https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/,gavin.carothers.name,68,18,,2027-01-01T01:13:03
-51128948,17,Espix: A small Unix-like operating system for the ESP32,https://github.com/RoanBrand/espix,github.com,33,7,,2026-12-31T05:17:39
-51140829,18,The $25B Eigenvector (2006) [pdf],https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf,rose-hulman.edu,86,31,,2027-01-01T00:33:49
-51132961,19,FreeBSD Is Ready for 2038,https://vivianvoss.net/blog/freebsd-2038,vivianvoss.net,32,23,,2026-12-31T14:10:22
-51104900,20,Nice Plaintext Formats,https://aartaka.me/plaintext-formats.html,aartaka.me,111,61,,2026-12-29T15:18:35
-51137603,21,Humans will walk on the moon again before HS2 is finished,https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished,keithbradnam.com,81,92,,2026-12-31T19:26:24
-51139415,22,Honest errors or fraud? AI audits of scientific papers raise host of questions,https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions,science.org,180,127,,2026-12-31T22:05:10
-51139409,23,Ask HN: Good alternatives to Claude?,https://news.ycombinator.com/item?id=51139409,news.ycombinator.com (Ask/Show HN),281,170,,2026-12-31T22:05:00
-51130998,24,The Art of Spying,https://engelsbergideas.com/essays/the-art-of-spying/,engelsbergideas.com,21,0,,2026-12-31T10:40:51
-51141353,25,The Rest Is Noise,https://blog.coredump.cx/p/the-rest-is-noise,blog.coredump.cx,22,3,,2027-01-01T01:23:40
-51081370,26,"1950s television – 6 channels, live streaming",https://1950stelevision.com/,1950stelevision.com,24,7,,2026-12-28T03:33:53
-51133521,27,"Home Assistant, beyond the light switch",https://dr-knz.net/ha/,dr-knz.net,152,82,,2026-12-31T14:51:14
-51139180,28,Fil-C Forks,https://fil-c.org/forks,fil-c.org,123,5,,2026-12-31T21:41:33
-51139410,29,Claude Shannon: Scientific Aspects of Juggling (1993) [pdf],https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf,jonglage.net,48,11,,2026-12-31T22:05:00
-51129161,30,A new generation of futexes,https://lwn.net/Articles/1102988/,lwn.net,25,0,,2026-12-31T05:56:41
-51088841,31,Why you can't get into big marathons anymore,https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/,cannyrun.com,43,94,,2026-12-28T15:13:28
-51118775,32,Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions,https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html,nytimes.com,13,1,,2026-12-30T13:40:59
-51129807,33,Chromium is in F-Droid,https://f-droid.org/packages/org.chromium.chrome.fdroid/,f-droid.org,289,87,,2026-12-31T07:49:12
-51133672,34,ChatGPT Desktop uploads local code with training and analytics off,https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass,mooth.ai,1376,482,,2026-12-31T15:01:25
-51110311,35,Cavity-fighting kisses inspire a toothpaste made with dead bacteria,https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html,english.elpais.com,88,21,,2026-12-29T21:27:10
-51098782,36,BeanDeck: A Z80 Cyberdeck,https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/,painfuldiodes.wordpress.com,23,5,,2026-12-29T04:15:32
-51133798,37,Changing one word flips AI detector Pangram's verdict from 100% AI to human,https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/,the-decoder.com,35,10,,2026-12-31T15:09:57
-51131345,38,Decline of beavers might be responsible for the link between Uralic languages,https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554,iflscience.com,27,1,,2026-12-31T11:20:51
-51140369,39,What do people do all day?,https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/,bcantrill.dtrace.org,308,273,,2026-12-31T23:45:18
-51134572,40,Open Source is Not Nough: Doug Moen on Curv and STEPS,https://alexalejandre.com/interviews/doug-moen/,alexalejandre.com,43,2,,2026-12-31T16:03:25
-51143406,41,Dow dumped record amount of likely cancer-causing toxin into Mississippi River,https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/,floodlightnews.org,5,0,,2027-01-01T05:54:22
-51140416,42,We made a singular update to our math repo,https://twitter.com/danintheory/status/2138766014485864878,twitter.com,26,4,,2026-12-31T23:49:51
-51131787,43,Performance Prompts,https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html,brendangregg.com,334,60,,2026-12-31T12:15:39
-51132881,44,"""Good Enough"" Local Inference on Mac",https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/,wwws.nightwatchcybersecurity.com,263,153,,2026-12-31T14:04:36
-51088569,45,"End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co,media.ccc.de,144,37,,2026-12-28T14:56:43
-51132740,46,"9,502 programming languages in one self-reproducing loop",https://ghuntley.com/quine/,ghuntley.com,169,106,,2026-12-31T13:55:13
-51142125,47,Tell HN: Today I have some hope about programming,https://news.ycombinator.com/item?id=51142125,news.ycombinator.com (Ask/Show HN),106,48,,2027-01-01T02:45:08
-51141760,48,Prime Curious 2027,https://t5k.org/curios/page.php?number_id=6053386,t5k.org,13,2,,2027-01-01T02:06:55
-51139332,49,Street names and numbers are coming to rural Canadian communities,https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html,nytimes.com,9,3,,2026-12-31T21:57:44
-51141341,50,Open Game Master – Self Hosted D&D Server with AI DM,https://opengamemaster.com/,opengamemaster.com,32,28,,2027-01-01T01:22:38
-51138188,51,"Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd,gov.uk,15,4,,2026-12-31T20:10:46
-51135159,52,Nimony 6.0.0 – The final evolution of Nim,https://nimony.org/version_6_0_0.html,nimony.org,160,59,,2026-12-31T16:39:45
-51140979,53,"Wriston, Havelock, and the Return of Orality",https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of,nealstephenson.substack.com,22,2,,2027-01-01T00:47:08
-51077970,54,How much do megapixels matter when making pictures?,https://ian-kydd-miller.com/2026/12/27/how-much-do-megapixels-really-matter-when-making-pictures/,ian-kydd-miller.com,19,12,,2026-12-27T20:39:32
-51140232,55,Plaud – Cybersecurity Incident,https://security.plaud.ai/notice,security.plaud.ai,44,15,,2026-12-31T23:32:05
-51133629,56,Niri 26.12 Released,https://lwn.net/Articles/1117144/,lwn.net,184,85,,2026-12-31T14:58:42
-51140099,57,Firecracker for macOS,https://github.com/exoharness/firecracker-macos,github.com,41,6,,2026-12-31T23:20:07
-51143096,58,1989 letter and EGA sprites found in unallocated sectors of Prince of Persia,https://github.com/0ldStaph/FloppoScope/blob/main/articles/prince-of-persia-1989/prince-of-persia-1990-floppy-1989-letter-art.md,github.com,4,2,,2027-01-01T05:03:08
-51141396,59,Interesting Research from 1926,https://bcmullins.github.io/research-from-1926/,bcmullins.github.io,21,2,,2027-01-01T01:27:11
-51130642,60,Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated,https://www.adashape.com,adashape.com,10,3,,2026-12-31T09:55:17
+51148915,1,TRELLIS.3,https://microsoft.github.io/TRELLIS.3/,microsoft.github.io,317,113,,2027-01-01T17:06:58
+51150192,2,OoOpsie: A new project from Matt Godbolt,https://ooopsie.dev/#program=sum-array,ooopsie.dev,148,31,,2027-01-01T18:32:25
+51146184,3,localhost has automatic subdomains,https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/,charemza.name,706,149,,2027-01-01T12:46:10
+51147917,4,"What if the bottleneck is software demand, not supply?",https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/,codemanship.wordpress.com,226,244,,2027-01-01T15:43:02
+51150413,5,Tell HN: Travis CI shutting down by July 2027,https://news.ycombinator.com/item?id=51150413,news.ycombinator.com (Ask/Show HN),96,23,,2027-01-01T18:48:35
+51148557,6,Newer Claude seems more willing to implement user tracking,https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking,lesswrong.com,143,42,,2027-01-01T16:38:30
+51148479,7,Chongqing on Cyberpunk 35mm,https://shellzine.net/chongqing-on-cyberpunk-35mm/,shellzine.net,135,23,,2027-01-01T16:32:13
+51111830,8,The Bell: A Muon Detecting Christmas Ornament,https://github.com/idlehandsdev/the-bell,github.com,69,6,,2026-12-29T23:25:45
+51147592,9,Public Domain Day 2027 in Literature,https://standardebooks.org/blog/public-domain-day-2027,standardebooks.org,134,26,,2027-01-01T15:09:29
+51148099,10,"Functor, Applicative, Monad",https://vitez.me/functor-applicative-monad,vitez.me,75,39,,2027-01-01T16:00:09
+51146328,11,Ask HN: What career will you switch to when AI replaces developers?,https://news.ycombinator.com/item?id=51146328,news.ycombinator.com (Ask/Show HN),193,435,,2027-01-01T13:04:49
+51148842,12,Statular (YC S23) Is Hiring a Founding Legal Engineer,https://www.workatastartup.com/jobs/130666,workatastartup.com,0,0,,2027-01-01T17:00:54
+51148392,13,Crusader Kings III and AI Use,https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/,forum.paradoxplaza.com,68,76,,2027-01-01T16:24:32
+51137492,14,The Last Shelf – A Project to Decentralize Anna's Archive,https://thelastshelf.org/,thelastshelf.org,1000,214,,2026-12-31T19:19:02
+51135410,15,Show HN: Big Wide – A social network built on RSS,https://bigwide.net/,bigwide.net,58,13,,2026-12-31T16:57:51
+51150910,16,Tell HN: Cloudflare took our platform offline over one customer's phishing,https://news.ycombinator.com/item?id=51150910,news.ycombinator.com (Ask/Show HN),27,2,,2027-01-01T19:22:16
+51143406,17,Dow dumped record amount of likely cancer-causing toxin into Mississippi River,https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/,floodlightnews.org,547,191,,2027-01-01T05:54:22
+51136885,18,River-1-Base: 2.66T-parameter open-weight model,https://river.ai/river-1-base,river.ai,1041,261,,2026-12-31T18:35:42
+51147543,19,Silicon Valley's obsession with AI looks a lot like religion (2024),https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/,thereader.mitpress.mit.edu,369,311,,2027-01-01T15:04:49
+51110706,20,Analysing 2048 on a 3×3 board,https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/,chiark.greenend.org.uk,18,0,,2026-12-29T21:53:56
+51144190,21,A toy phone sold on Amazon had a hidden program in it to check in and send texts,https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home,aaddrick.com,300,105,,2027-01-01T08:13:18
+51147905,22,The frustrations of Show HN in the AI age,https://timjansen.id/p/feed/post/21,timjansen.id,188,127,,2027-01-01T15:42:20
+51147777,23,DINO.mp4: A tiny vision model compiled to H.264,https://github.com/dimentary/dino-mp4,github.com,65,6,,2027-01-01T15:29:57
+51144680,24,"Welp, my thesis problem is probably solved now",https://juliptic.github.io/posts/2026/12/welp/,juliptic.github.io,142,126,,2027-01-01T09:35:36
+51147904,25,Italian Radio 1983: A Technical Discussion,https://nihilarity.com/reconstructing-rock-time/,nihilarity.com,9,0,,2027-01-01T15:42:15
+51149357,26,SpaceX takes ownership of all inputs to Grok,https://twitter.com/Senerman/status/2138786177440219534,twitter.com,110,25,,2027-01-01T17:37:41
+51141341,27,Open Game Master – Self hosted D&D server with AI dungeon master,https://opengamemaster.com/,opengamemaster.com,43,44,,2027-01-01T01:22:38
+51111227,28,Why copy-protected Apple II floppies look corrupt to a disk checker,https://norsewanderer.com/blog/BlogDSK9.html,norsewanderer.com,7,0,,2026-12-29T22:33:08
+51148908,29,A list of disposable email domains,https://github.com/disposable-email-domains/disposable-email-domains,github.com,44,24,,2027-01-01T17:06:39
+51146010,30,How not to release historic source code (2024),https://www.os2museum.com/wp/how-not-to-release-historic-source-code/,os2museum.com,104,23,,2027-01-01T12:23:28
+51132961,31,FreeBSD Is Ready for 2038,https://vivianvoss.net/blog/freebsd-2038,vivianvoss.net,95,63,,2026-12-31T14:10:22
+51118325,32,Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor,https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html,tinycomputers.io,48,20,,2026-12-30T12:55:45
+51147927,33,Alternative Firmware for Oasis Mini Sand Tables,https://thrl.ing/,thrl.ing,28,3,,2027-01-01T15:43:45
+51148773,34,Show HN: mi1gba – run Monkey Island 1 on a gba,https://github.com/iamjackg/mi1gba,github.com,12,2,,2027-01-01T16:56:17
+51114427,35,"Another jaguar spotted in Arizona, raising hope for species in US",https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91,apnews.com,173,78,,2026-12-30T04:35:53
+51145206,36,"Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",https://github.com/ianchitdas/Cadence,github.com,99,30,,2027-01-01T10:46:35
+51114742,37,Lisp Interpreter in SQL (2025),https://explainextended.com/2025/12/31/happy-new-year-17/,explainextended.com,59,1,,2026-12-30T05:17:55
+51145835,38,Tell HN: You can't ever change your Anthropic email,https://news.ycombinator.com/item?id=51145835,news.ycombinator.com (Ask/Show HN),390,255,,2027-01-01T12:02:37
+51136895,39,Bliss lies on the other side of boredom,https://www.henrikkarlsson.xyz/p/boredom,henrikkarlsson.xyz,227,57,,2026-12-31T18:36:08
+51139122,40,Squid reveal a different evolutionary route to complex nervous systems,https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/,scitechdaily.com,170,27,,2026-12-31T21:37:17
+51088624,41,"A New ""Grammar of Ornament""",https://sarahconstantin.substack.com/p/a-new-grammar-of-ornament,sarahconstantin.substack.com,19,1,,2026-12-28T15:00:08
+51139671,42,Tell HN: Opus 5.5 is aggressively checking licenses,https://news.ycombinator.com/item?id=51139671,news.ycombinator.com (Ask/Show HN),879,619,,2026-12-31T22:33:02
+51148415,43,6K Monitors,https://etbe.coker.com.au/2027/01/01/6k-monitors/,etbe.coker.com.au,10,11,,2027-01-01T16:26:24
+51147603,44,We exposed customer account details on December 30,https://37signals.com/notice/2026-12-30/post-mortem,37signals.com,108,36,,2027-01-01T15:11:12
+51137210,45,Optimus Gen 3 plays soccer [video],https://www.youtube.com/watch?v=QdqXwaX1sqg,youtube.com,259,407,,2026-12-31T19:00:02
+51150820,46,Diplomatic HTTP Error Status Codes,https://news.ycombinator.com/item?id=51150820,news.ycombinator.com (Ask/Show HN),5,1,,2027-01-01T19:15:36
+51139625,47,Open Problems in History,https://historyproblems.com/about,historyproblems.com,222,59,,2026-12-31T22:28:34
+51149095,48,Anthropic says it 'unintentionally' sent chat and location data to a third party,https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift,theverge.com,29,6,,2027-01-01T17:20:37
+51141224,49,Keeping SSH keys off my laptop,https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/,gavin.carothers.name,218,107,,2027-01-01T01:13:03
+51096376,50,40C3: The (Esperanto) ET-SoC-1 talk [video],https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk,media.ccc.de,24,8,,2026-12-28T23:34:29
+51129413,51,The Bomb-Maker next door,https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door,theguardian.com,59,16,,2026-12-31T06:40:06
+51139409,52,Ask HN: Good alternatives to Claude?,https://news.ycombinator.com/item?id=51139409,news.ycombinator.com (Ask/Show HN),527,341,,2026-12-31T22:05:00
+51128948,53,Espix: A small Unix-like operating system for the ESP32,https://github.com/RoanBrand/espix,github.com,132,27,,2026-12-31T05:17:39
+51137603,54,Humans will walk on the Moon again before HS2 is finished,https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished,keithbradnam.com,151,236,,2026-12-31T19:26:24
+51146651,55,Happy Super Prime 2027 New Year to All,https://t5k.org/curios/page.php?number_id=6053386,t5k.org,29,2,,2027-01-01T13:37:24
+51108697,56,"""Read Kierkegaard. And Flush.""",https://oldster.substack.com/p/read-kierkegaard-and-flush,oldster.substack.com,69,38,,2026-12-29T19:37:40
+51150377,57,"Kroger sends workers talking points amid media, government criticism-memo",https://www.reuters.com/legal/legalindustry/kroger-sends-workers-talking-points-amid-media-government-criticism-memo-2026-12-31/,reuters.com,9,0,,2027-01-01T18:45:35
+51142878,58,The Joy of Kintsugi,https://www.autodidacts.io/the-joy-of-kintsugi/,autodidacts.io,112,31,,2027-01-01T04:28:53
+51149053,59,I Built an Image Forensics Tool. Then It Lost a Boat,https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/,argeliuslabs.com,10,2,,2027-01-01T17:17:01
+51134890,60,Claude Sift Beacon Evidence,https://github.com/DavidBellamy/claude-sift-beacon-evidence,github.com,950,616,,2026-12-31T16:22:24
